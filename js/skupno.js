@@ -1,24 +1,10 @@
 /* =========================================================
    SKUPNO ZA VSE STRANI
-   Glava z menijem, noga, prehodi med stranmi, pokrajina v ozadju
+   Datum v glavi, meni na telefonu, prehodi med stranmi
    in pomožne funkcije za varen prikaz vsebin.
-   Meni spreminjaš samo tukaj (PREDALI).
+   Glavo in nogo urejaš v scripts/sestavi_strani.py.
    ========================================================= */
 (() => {
-  const PREDALI = [
-    { id: 'domov',      ime: 'Domov',       href: 'index.html' },
-    { id: 'literatura', ime: 'Literatura',  href: 'literatura.html' },
-    { id: 'znanost',    ime: 'Znanost',     href: 'znanost.html' },
-    { id: 'zgodovina',  ime: 'Zgodovina',   href: 'zgodovina.html' },
-    { id: 'para',       ime: 'Para NT',     href: 'para-nt.html' },
-    { id: 'ndd',        ime: 'NT in NDD',   href: 'nt-ndd.html' },
-    { id: 'studenti',   ime: 'NT in študenti', href: 'nt-studenti.html' },
-    { id: 'projekti',   ime: 'Projekti',    href: 'projekti.html' },
-    { id: 'pravila',    ime: 'Pravila',     href: 'pravila.html' },
-    { id: 'povezave',   ime: 'Povezave',    href: 'povezave.html' }
-  ];
-  const EMAIL = 'miran.kondric@fsp.uni-lj.si';
-
   /* ---------- Pomožne funkcije (uporablja jih tudi vsebina.js) ---------- */
   const el = (tag, lastnosti = {}, ...otroci) => {
     const e = document.createElement(tag);
@@ -45,6 +31,7 @@
   const varnaSlika = (pot) => {
     if (typeof pot !== 'string') return '';
     const p = pot.trim().replace(/^\//, '');
+    if (/^https:\/\/(upload|thumb)\.wikimedia\.org\/[\w\-./%(),~]+\.(jpe?g|png|webp)$/i.test(pot.trim())) return pot.trim(); // fotografije z Wikimedie
     const ok = /^slike\/[\w\-./% ]+\.(jpe?g|png|webp|gif|avif)$/i.test(p) || /^knjiga\/[a-z0-9-]+\/naslovnica\.webp$/.test(p);
     return ok && !p.includes('..') ? p : '';
   };
@@ -97,71 +84,51 @@
   /* Pokaži stran, ko je vsebina izrisana */
   const pokazi = () => requestAnimationFrame(() => document.body.classList.remove('cakam'));
 
-  window.MK = { pokazi, el, varnaPovezava, varnaSlika, povezava, brezSumnikov, datumSl, md, naloziJSON, PREDALI };
+  window.MK = { pokazi, el, varnaPovezava, varnaSlika, povezava, brezSumnikov, datumSl, md, naloziJSON };
 
-  /* ---------- Glava ---------- */
-  const stran = document.body.dataset.stran || '';
-  const glava = document.getElementById('glava');
-  if (glava && !glava.children.length) {
-    const vrstica = (glava.dataset.vrstica || 'Zapisi o športu in zgodovini|Radenci, Ljubljana').split('|');
-    const prva = PREDALI.find(p => p.id === stran)?.ime || 'Domov';
-    glava.replaceChildren(
-      el('div', { class: 'vrstica' }, el('span', { text: prva }), el('span', { text: vrstica[0] }), el('span', { text: vrstica[1] || '' })),
-      el('hr', { class: 'enojna' }),
-      el('a', { class: 'ime', href: 'index.html', text: 'Miran Kondrič' }),
-      el('hr', { class: 'dvojna' }),
-      el('nav', { 'aria-label': 'Glavna navigacija' },
-        el('ul', {}, PREDALI.map(p => el('li', {},
-          el('a', { href: p.href, 'aria-current': p.id === stran ? 'page' : null, text: p.ime }))))),
-      el('hr', { class: 'enojna' })
-    );
+  /* ---------- Datum v glavi (kot na časopisu) ---------- */
+  const danes = new Date();
+  document.querySelectorAll('time.danes').forEach(t => {
+    const besedilo = danes.toLocaleDateString('sl-SI', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    t.textContent = besedilo.charAt(0).toUpperCase() + besedilo.slice(1);
+    t.dateTime = danes.toISOString().slice(0, 10);
+  });
+  document.querySelectorAll('.leto-zdaj').forEach(e => { e.textContent = danes.getFullYear(); });
+
+  /* ---------- Meni na telefonu in tablici ---------- */
+  const gumb = document.querySelector('.meni-gumb');
+  const meni = document.getElementById('meni');
+  if (gumb && meni) {
+    const nastavi = (odprt) => { meni.classList.toggle('odprt', odprt); gumb.setAttribute('aria-expanded', String(odprt)); };
+    gumb.addEventListener('click', () => nastavi(gumb.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && meni.classList.contains('odprt')) { nastavi(false); gumb.focus(); } });
   }
 
-  /* ---------- Noga ---------- */
-  const noga = document.getElementById('kontakt');
-  if (noga && !noga.children.length) {
-    const leto = new Date().getFullYear();
-    noga.append(el('div', { class: 'wrap' },
-      el('div', { class: 'noga-mreza' },
-        el('div', {},
-          el('h2', { text: 'Pišite mi' }),
-          el('p', { text: 'Za vprašanja o knjigah, projektih ali zgodovini namiznega tenisa.' }),
-          el('a', { class: 'email', href: `mailto:${EMAIL}`, text: EMAIL })),
-        el('div', {},
-          el('h3', { text: 'Naslov' }),
-          el('p', {}, 'Fakulteta za šport', el('br'), 'Gortanova 22', el('br'), '1000 Ljubljana')),
-        el('div', {},
-          el('h3', { text: 'Predali' }),
-          el('ul', { class: 'noga-predali' }, PREDALI.slice(1).map(p => el('li', {}, el('a', { href: p.href, text: p.ime })))))),
-      el('div', { class: 'spodaj' }, el('span', { text: `© ${leto} Miran Kondrič` }), el('a', { href: '#', text: 'Na vrh' }))));
+  /* Na telefonu je meni ena drsna vrstica: trenutni predal naj bo viden */
+  const trenutni = document.querySelector('.meni a[aria-current]');
+  if (trenutni && meni && meni.scrollWidth > meni.clientWidth) {
+    meni.scrollLeft = trenutni.offsetLeft - (meni.clientWidth - trenutni.offsetWidth) / 2;
   }
 
-  /* Leto v nogi */
-  document.querySelectorAll('.leto-zdaj').forEach(e => { e.textContent = new Date().getFullYear(); });
+  /* ---------- Gričevje v ozadju (nežen parallax) ---------- */
+  const pokrajina = document.querySelector('.ozadje-pokrajina img');
+  if (pokrajina) {
+    pokrajina.addEventListener('error', () => pokrajina.parentElement.remove(), { once: true });
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      let caka = false;
+      addEventListener('scroll', () => {
+        if (caka) return; caka = true;
+        requestAnimationFrame(() => {
+          const y = Math.min(scrollY * 0.1, innerHeight * 0.5);
+          pokrajina.style.transform = `translate3d(-50%, ${-y}px, 0)`;
+          caka = false;
+        });
+      }, { passive: true });
+    }
+  }
 
   /* Strani brez vsebin iz urejevalnika (npr. knjiga) se pokažejo takoj */
   if (!document.querySelector('script[src$="vsebina.js"], script[src$="knjiga.js"]')) pokazi();
-
-  /* ---------- Okrasne slike: če datoteke ni, jo skrij ---------- */
-  document.querySelectorAll('img.risba, .ozadje-pokrajina img').forEach(img => {
-    const skrij = () => (img.closest('.ozadje-pokrajina') || img).remove();
-    if (img.complete && img.naturalWidth === 0) skrij();
-    else img.addEventListener('error', skrij, { once: true });
-  });
-
-  /* ---------- Pokrajina v ozadju (parallax) ---------- */
-  const pokrajina = document.querySelector('.ozadje-pokrajina img');
-  if (pokrajina && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    let caka = false;
-    addEventListener('scroll', () => {
-      if (caka) return; caka = true;
-      requestAnimationFrame(() => {
-        const y = Math.min(scrollY * 0.12, innerHeight * 0.6);
-        pokrajina.style.transform = `translate3d(-50%, ${-y}px, 0)`;
-        caka = false;
-      });
-    }, { passive: true });
-  }
 
   /* ---------- Prehodi med stranmi ---------- */
   document.addEventListener('click', e => {
