@@ -39,6 +39,13 @@
     return a;
   };
 
+  /* Novičke: naslov, datum, nekaj vrstic, povezava Več, po želji slika */
+  const novice = async (ime, praznoBesedilo) => {
+    const d = await naloziJSON(ime); uvod(d.uvod);
+    const vse = (d.novice || []).filter(n => n.objavljeno !== false && n.naslov).sort(poDatumu);
+    cilj.replaceChildren(vse.length ? el('div', { class: 'kartice' }, vse.map(k => kartica(k))) : prazno(praznoBesedilo));
+  };
+
   const RISALCI = {
     /* ---------------- DOMOV ---------------- */
     async domov() {
@@ -72,9 +79,13 @@
       const d = await naloziJSON('literatura'); uvod(d.uvod);
       const knjige = (d.knjige || []).filter(k => k.naslov).sort(poDatumu);
       if (!knjige.length) return cilj.replaceChildren(prazno('Knjige bodo kmalu dodane.'));
+      const imeKnjige = (pot) => String(pot || '').split('/').pop().replace(/\.[^.]+$/, '').toLowerCase()
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
       cilj.replaceChildren(el('ol', { class: 'knjige' }, knjige.map(k => {
-        const href = varnaPovezava(k.povezava);
-        const naslovnica = slika(k.naslovnica, `Naslovnica: ${k.naslov}`) ||
+        const id = k.datoteka ? imeKnjige(k.datoteka) : '';
+        if (id) k.bralnik = true;
+        const href = id ? `knjiga.html?k=${id}` : varnaPovezava(k.povezava);
+        const naslovnica = slika(k.naslovnica, `Naslovnica: ${k.naslov}`) || (id ? slika(`knjiga/${id}/naslovnica.webp`, `Naslovnica: ${k.naslov}`) : null) ||
           el('div', { class: 'brez-naslovnice', 'aria-hidden': 'true' }, el('span', { text: k.naslov }));
         return el('li', { class: 'knjiga' },
           href ? povezava(href, naslovnica, 'knjiga-naslovnica') : el('div', { class: 'knjiga-naslovnica' }, naslovnica),
@@ -171,6 +182,10 @@
       const vidni = (d.projekti || []).filter(p => p.objavljeno !== false && p.naslov).sort(poDatumu);
       cilj.replaceChildren(vidni.length ? el('div', { class: 'kartice' }, vidni.map(k => kartica(k))) : prazno('Novice o projektih bodo objavljene tukaj.'));
     },
+
+    /* ---------------- NT IN NDD, NT IN ŠTUDENTI (novičke) ---------------- */
+    async ndd() { await novice('ndd', 'Novice bodo objavljene tukaj.'); },
+    async studenti() { await novice('studenti', 'Novice o dosežkih študentov bodo objavljene tukaj.'); },
 
     /* ---------------- PRAVILA ---------------- */
     async pravila() {

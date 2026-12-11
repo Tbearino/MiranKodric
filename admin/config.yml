@@ -26,7 +26,7 @@ public_folder: /slike/vsebina
 media_libraries:
   default:
     config:
-      max_file_size: 15000000        # 15 MB pred stiskanjem
+      max_file_size: 30000000        # 30 MB (slike se stisnejo, PDF knjige do 25 MB)
       slugify_filename: true         # brez šumnikov in presledkov v imenih datotek
       transformations:
         raster_image:                # fotografije se samodejno pomanjšajo in stisnejo
@@ -84,11 +84,30 @@ collections:
               - { name: naslov, label: Naslov, widget: string }
               - { name: avtorji, label: Avtorji, widget: string, required: false }
               - { name: leto, label: Leto izida, widget: string, required: false }
+              - { name: kraj, label: Kraj izida, widget: string, required: false }
               - { name: vrsta, label: Vrsta, widget: select, options: [Monografija, Priročnik, Učbenik, Zbornik, DVD, Drugo], required: false }
-              - { name: opis, label: Kratek opis, widget: text, required: false }
-              - { name: naslovnica, label: Naslovnica, widget: image, required: false }
-              - { name: povezava, label: "Povezava (npr. knjiga.html ali spletni naslov)", widget: string, required: false, hint: "Za knjigo z bralnikom na tej strani vpiši ime strani, npr. knjiga.html." }
-              - { name: bralnik, label: "Knjigo je mogoče brati na strani", widget: boolean, default: false }
+              - { name: opis, label: "Kratek opis (za seznam knjig)", widget: text, required: false }
+              - { name: opis_dolg, label: "Daljši opis (za stran knjige)", widget: markdown, required: false, buttons: [bold, italic, link], editor_components: [], modes: [rich_text] }
+              - { name: naslovnica, label: "Naslovnica (neobvezno)", widget: image, required: false, hint: "Če je ne naložiš, se samodejno uporabi prva stran knjige." }
+              - name: datoteka
+                label: "Knjiga za branje na spletu (PDF ali Word)"
+                widget: file
+                required: false
+                media_folder: /knjige/izvirniki
+                public_folder: /knjige/izvirniki
+                accept: ".pdf,.docx,.doc,.odt,application/pdf"
+                hint: "Naloži PDF (priporočeno) ali Word. Stran za listanje se pripravi sama v nekaj minutah. Datoteka naj ima kratko ime brez šumnikov, npr. janez-nemec.pdf, in naj ne presega 25 MB."
+              - name: kazalo
+                label: "Kazalo (neobvezno)"
+                label_singular: Poglavje
+                widget: list
+                required: false
+                summary: "{{stran}} – {{naslov}}"
+                fields:
+                  - { name: naslov, label: "Naslov poglavja", widget: string }
+                  - { name: stran, label: "Stran v PDF-ju", widget: number, value_type: int, min: 1 }
+              - { name: povezava, label: "Povezava (samo za knjige brez PDF-ja)", widget: string, required: false, hint: "Npr. spletna stran založbe. Pri naloženem PDF-ju pusti prazno." }
+              - { name: bralnik, label: "Knjigo je mogoče brati na strani", widget: boolean, default: false, hint: "Pri naloženem PDF-ju se nastavi samo." }
 
   # ---------------- ZNANOST ----------------
   - name: znanost
@@ -157,6 +176,52 @@ collections:
               - { name: izrezek, label: "Izrezek (slika članka)", widget: image, required: false }
               - { name: opis, label: Kratek opis, widget: text, required: false }
               - { name: povezava, label: "Povezava do članka", widget: string, required: false }
+
+  # ---------------- NT IN NDD ----------------
+  - name: ndd
+    label: NT in NDD
+    icon: neurology
+    files:
+      - name: ndd
+        label: NT in NDD
+        file: vsebina/ndd.json
+        fields:
+          - { name: uvod, label: "Uvod predala", widget: text, required: false }
+          - name: novice
+            label: Novice
+            label_singular: Novica
+            widget: list
+            summary: "{{datum}} – {{naslov}}"
+            fields:
+              - { name: naslov, label: Naslov, widget: string }
+              - { name: datum, label: Datum, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+              - { name: opis, label: "Besedilo (3–4 vrstice)", widget: text, hint: "Kratek opis novice. Za podrobnosti dodaj povezavo." }
+              - { name: povezava, label: "Povezava Več (neobvezno)", widget: string, required: false, hint: "Začni z https://" }
+              - { name: slika, label: "Slika (neobvezno)", widget: image, required: false }
+              - { name: objavljeno, label: "Objavljeno na strani", widget: boolean, default: true }
+
+  # ---------------- NT IN ŠTUDENTI ----------------
+  - name: studenti
+    label: NT in študenti
+    icon: school
+    files:
+      - name: studenti
+        label: NT in študenti
+        file: vsebina/studenti.json
+        fields:
+          - { name: uvod, label: "Uvod predala", widget: text, required: false }
+          - name: novice
+            label: Novice
+            label_singular: Novica
+            widget: list
+            summary: "{{datum}} – {{naslov}}"
+            fields:
+              - { name: naslov, label: Naslov, widget: string }
+              - { name: datum, label: Datum, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+              - { name: opis, label: "Besedilo (3–4 vrstice)", widget: text, hint: "Kratek opis dosežka. Za podrobnosti dodaj povezavo." }
+              - { name: povezava, label: "Povezava Več (neobvezno)", widget: string, required: false, hint: "Začni z https://" }
+              - { name: slika, label: "Slika (neobvezno)", widget: image, required: false }
+              - { name: objavljeno, label: "Objavljeno na strani", widget: boolean, default: true }
 
   # ---------------- PROJEKTI ----------------
   - name: projekti
