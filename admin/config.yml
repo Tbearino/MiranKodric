@@ -55,15 +55,69 @@ collections:
           - { name: uvod_besedilo, label: "Uvodno besedilo", widget: markdown, buttons: [bold, italic, link], editor_components: [], modes: [rich_text] }
           - { name: uvod_slika, label: "Fotografija", widget: image, required: false }
           - { name: uvod_podnapis, label: "Podnapis pod fotografijo", widget: string, required: false }
-          - { name: o_avtorju, label: "O avtorju", widget: markdown, buttons: [bold, italic, link], editor_components: [], modes: [rich_text] }
+
+  # ---------------- O AVTORJU ----------------
+  - name: avtor
+    label: O avtorju
+    icon: person
+    files:
+      - name: avtor
+        label: O avtorju
+        file: vsebina/avtor.json
+        fields:
+          - { name: oznaka, label: "Majhen napis nad naslovom", widget: string, required: false }
+          - { name: naslov, label: "Naslov strani", widget: string }
+          - { name: besedilo, label: "Besedilo o meni", widget: markdown, buttons: [bold, italic, link], editor_components: [], modes: [rich_text], hint: "Prvi odstavek se izpiše večje in se pokaže tudi na domači strani." }
+          - { name: slika, label: "Portret", widget: image, required: false, hint: "Fotografija ostane v naravnih barvah." }
+          - { name: podnapis, label: "Podnapis pod portretom", widget: string, required: false }
           - name: casovnica
             label: Časovnica
             label_singular: Dogodek
             widget: list
+            required: false
             summary: "{{leto}} – {{dogodek}}"
             fields:
               - { name: leto, label: Leto, widget: string }
               - { name: dogodek, label: Dogodek, widget: string }
+          - name: povezave
+            label: "Povezave (01 — Naslov →)"
+            label_singular: Povezava
+            widget: list
+            required: false
+            summary: "{{naslov}}"
+            fields:
+              - { name: naslov, label: Naslov, widget: string }
+              - { name: opis, label: "Kratek opis (neobvezno)", widget: string, required: false }
+              - { name: povezava, label: "Povezava", widget: string, hint: "Stran na tej spletni strani (npr. znanost.html) ali zunanji naslov, ki se začne s https://" }
+
+  # ---------------- NOVICE IN ZAPISI ----------------
+  - name: novice
+    label: Novice in zapisi
+    icon: newspaper
+    files:
+      - name: novice
+        label: Novice in zapisi
+        file: vsebina/novice.json
+        fields:
+          - { name: uvod, label: "Podnaslov strani", widget: text, required: false }
+          - name: zapisi
+            label: Zapisi
+            label_singular: Zapis
+            widget: list
+            summary: "{{datum}} – {{naslov}}"
+            hint: "Novice iz predalov NT in NDD, NT in študenti ter Projekti se na strani Novice pokažejo same."
+            fields:
+              - { name: naslov, label: Naslov, widget: string }
+              - { name: kategorija, label: Kategorija, widget: select, options: [Zgodovina, Znanost, Šport, Para NT, Projekti, Študenti], required: false }
+              - { name: datum, label: Datum, widget: datetime, format: "YYYY-MM-DD", time_format: false, required: false }
+              - { name: opis, label: "Kratek povzetek (2–3 vrstice)", widget: text }
+              - { name: slika, label: "Fotografija", widget: image, required: false }
+              - { name: podnapis, label: "Podnapis pod fotografijo", widget: string, required: false }
+              - { name: vir, label: "Vir fotografije", widget: string, required: false }
+              - { name: besedilo, label: "Celotno besedilo (neobvezno)", widget: markdown, required: false, editor_components: [image], hint: "Če napišeš besedilo, dobi zapis svojo stran. Sicer uporabi povezavo spodaj." }
+              - { name: povezava, label: "Povezava Preberi več (neobvezno)", widget: string, required: false }
+              - { name: izpostavljeno, label: "Izpostavi na vrhu strani Novice", widget: boolean, default: false }
+              - { name: objavljeno, label: "Objavljeno", widget: boolean, default: true }
 
   # ---------------- LITERATURA ----------------
   - name: literatura
@@ -141,7 +195,54 @@ collections:
         label: Zgodovina
         file: vsebina/zgodovina.json
         fields:
-          - { name: uvod, label: "Uvod", widget: markdown, required: false, buttons: [bold, italic, link], editor_components: [] }
+          - { name: oznaka, label: "Majhen napis nad naslovom", widget: string, required: false }
+          - { name: naslov, label: "Naslov strani", widget: string }
+          - { name: podnaslov, label: "Podnaslov (ležeče)", widget: string, required: false }
+          - { name: glavna_slika, label: "Glavna fotografija (široka, barvna)", widget: image, required: false }
+          - { name: glavna_podnapis, label: "Podnapis glavne fotografije", widget: string, required: false }
+          - { name: glavna_vir, label: "Vir glavne fotografije", widget: string, required: false }
+          - { name: uvod, label: "Uvodni odstavek", widget: markdown, required: false, buttons: [bold, italic, link], editor_components: [] }
+          - name: casovnica
+            label: Časovnica
+            label_singular: Dogodek
+            widget: list
+            required: false
+            summary: "{{leto}} – {{naslov}}"
+            fields:
+              - { name: leto, label: Leto, widget: string }
+              - { name: naslov, label: Naslov, widget: string, required: false }
+              - { name: opis, label: "Kratek opis", widget: text, required: false }
+          - name: fotografije
+            label: "Fotografije v sredini"
+            label_singular: Fotografija
+            widget: list
+            required: false
+            summary: "{{podnapis}}"
+            fields:
+              - { name: slika, label: Fotografija, widget: image }
+              - { name: podnapis, label: Podnapis, widget: string, required: false }
+              - { name: vir, label: "Vir / avtor fotografije", widget: string, required: false }
+          - { name: citat, label: "Citat", widget: text, required: false }
+          - { name: citat_avtor, label: "Avtor citata", widget: string, required: false }
+          - name: mejniki
+            label: "Pomembne letnice (stranski stolpec)"
+            label_singular: Letnica
+            widget: list
+            required: false
+            summary: "{{leto}} – {{opis}}"
+            fields:
+              - { name: leto, label: Leto, widget: string }
+              - { name: opis, label: Opis, widget: string }
+          - name: arhiv
+            label: "Iz arhiva (galerija na dnu)"
+            label_singular: Fotografija
+            widget: list
+            required: false
+            summary: "{{podnapis}}"
+            fields:
+              - { name: slika, label: Fotografija, widget: image }
+              - { name: podnapis, label: Podnapis, widget: string, required: false }
+              - { name: vir, label: "Vir / avtor fotografije", widget: string, required: false }
           - name: poglavja
             label: Poglavja
             label_singular: Poglavje
@@ -151,8 +252,9 @@ collections:
               - { name: naslov, label: "Naslov poglavja", widget: string }
               - { name: slika, label: "Fotografija", widget: image, required: false }
               - { name: podnapis, label: "Podnapis pod fotografijo", widget: string, required: false }
+              - { name: vir, label: "Vir fotografije", widget: string, required: false }
               - { name: besedilo, label: "Besedilo", widget: markdown, required: false, editor_components: [image] }
-              - { name: tabela, label: "Tabela", widget: text, required: false, hint: "Označi celice v Excelu ali Wordu, kopiraj in prilepi sem. Prva vrstica je glava tabele." }
+              - { name: tabela, label: "Tabela", widget: text, required: false, hint: "Označi celice v Excelu ali Wordu, kopiraj in prilepi sem. Prva vrstica je glava tabele. Pozor: tabela je javna — brez osebnih podatkov (e-naslovi, telefoni, vpisne številke)." }
 
   # ---------------- PARA NT ----------------
   - name: para

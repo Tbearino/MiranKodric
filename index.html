@@ -5,57 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Miran Kondrič — namizni tenis, znanost in zgodovina</title>
 <meta name="description" content="prof. dr. Miran Kondrič: knjige, znanstvene objave, zgodovina in projekti namiznega tenisa.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="preload" href="pisave/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="pisave/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="preload" href="vsebina/domov.json" as="fetch" crossorigin="anonymous">
 <link rel="preload" href="vsebina/projekti.json" as="fetch" crossorigin="anonymous">
 <link rel="preload" href="vsebina/znanost.json" as="fetch" crossorigin="anonymous">
-<style>
-/* ---------- VODILNI ČLANEK ---------- */
-.vodilni{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3.5rem;padding:3.5rem 0 1rem;align-items:start}
-@media (max-width:860px){.vodilni{grid-template-columns:1fr;gap:2rem}}
-.vodilni .oznaka{font-style:italic;color:var(--vino);margin-bottom:.6rem}
-.vodilni h1{font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.05;margin-bottom:1rem}
-.podpis{font-size:.85rem;color:var(--crnilo-2);padding:.6rem 0;border-block:1px solid var(--crnilo);margin-bottom:1.4rem;display:flex;flex-wrap:wrap;gap:.2rem 1.4rem}
-.stolpca{columns:2 16rem;column-gap:2.2rem;text-align:justify;hyphens:auto;font-size:1.02rem}
-.stolpca p:first-child::first-letter{
-  font-family:var(--display);font-weight:700;float:left;font-size:4.2em;line-height:.8;
-  padding:.06em .08em 0 0;color:var(--crnilo);
-}
-
-/* ---------- POKRAJINA ---------- */
-.pokrajina{margin-top:4rem}
-
-/* ---------- O AVTORJU ---------- */
-.avtor{position:relative;border:1px solid var(--crnilo);padding:2.4rem;display:grid;grid-template-columns:1fr;gap:3rem}
-.avtor .besedilo{columns:2 20rem;column-gap:3.5rem}
-.avtor .besedilo p{max-width:none}
-.avtor .casovnica{break-inside:avoid;margin-top:0}
-.avtor::before{content:"";position:absolute;inset:6px;border:1px solid var(--crnilo);pointer-events:none}
-.avtor h2{position:relative;z-index:1}@media (max-width:860px){.avtor{grid-template-columns:1fr;padding:1.6rem;gap:1.5rem}}
-.avtor h2{font-size:clamp(1.8rem,3.4vw,2.5rem);text-align:center;margin:-3.6rem auto 1.8rem;background:var(--papir);padding:0 1.2rem;width:max-content;max-width:100%;grid-column:1/-1}
-.casovnica{margin:1.6rem 0 0;padding:0;list-style:none;border-top:1px solid var(--crnilo);font-size:.98rem}
-.casovnica li{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:1rem;padding:.55rem 0;border-bottom:1px solid var(--crta)}
-.casovnica .l{font-family:var(--display);color:var(--vino)}
-.avtor .besedilo p:last-of-type{margin-bottom:0}
-.domov-sekcija{padding-top:1rem}
-</style>
 </head>
 <body data-stran="domov" class="cakam">
-<div class="ozadje-pokrajina" aria-hidden="true">
-  <img src="slike/goricko.png" alt="">
-</div>
 
-<header class="masthead wrap" id="glava">
-  <div class="vrstica"><span>Domov</span><span>Namizni tenis, znanost in zgodovina</span><span>Radenci, Ljubljana</span></div>
-  <hr class="enojna">
-  <a class="ime" href="index.html">Miran Kondrič</a>
-  <hr class="dvojna">
-  <nav aria-label="Glavna navigacija">
-    <ul>
+<!-- GLAVA -->
+<a class="preskoci" href="#vsebina-strani">Preskoči na vsebino</a>
+<header class="glava" id="glava">
+  <div class="wrap">
+    <div class="glava-datum"><span class="kraj">Ljubljana · Radenci</span><time class="danes"></time></div>
+    <div class="glava-vrh">
+      <div>
+        <a class="ime" href="index.html">Miran Kondrič</a>
+        <p class="geslo">Namizni tenis<span aria-hidden="true">·</span>Znanost<span aria-hidden="true">·</span>Zgodovina</p>
+      </div>
+      <img class="glava-risba" src="slike/lopar.svg" alt="" width="280" height="130">
+    </div>
+  </div>
+  <button class="meni-gumb" type="button" aria-expanded="false" aria-controls="meni"><span class="crte" aria-hidden="true"><i></i><i></i></span>Meni</button>
+  <nav class="meni" id="meni" aria-label="Glavna navigacija">
+    <ul class="wrap">
       <li><a href="index.html" aria-current="page">Domov</a></li>
+      <li><a href="novice.html">Novice</a></li>
       <li><a href="literatura.html">Literatura</a></li>
       <li><a href="znanost.html">Znanost</a></li>
       <li><a href="zgodovina.html">Zgodovina</a></li>
@@ -65,30 +41,38 @@
       <li><a href="projekti.html">Projekti</a></li>
       <li><a href="pravila.html">Pravila</a></li>
       <li><a href="povezave.html">Povezave</a></li>
+      <li><a href="o-avtorju.html">O avtorju</a></li>
     </ul>
   </nav>
-  <hr class="enojna">
 </header>
+<!-- /GLAVA -->
 
-<main>
+<main id="vsebina-strani">
   <!-- ============ UVOD (ureja se v urejevalniku: Domača stran) ============ -->
   <article class="wrap vodilni">
     <figure class="okvir">
-      <img id="d-slika" src="slike/naslovna.jpg" alt="Dva mlada igralca z loparjema za namizni tenis, stara fotografija" width="898" height="1360">
-      <figcaption id="d-podnapis">Igralca namiznega tenisa, Murska Sobota, trideseta leta. Iz zasebnega arhiva Jožeta Nemca.</figcaption>
+      <img id="d-slika" src="slike/naslovna.jpg" alt="" width="898" height="1360">
+      <figcaption id="d-podnapis"></figcaption>
     </figure>
     <div>
       <p class="oznaka" id="d-oznaka">Dobrodošli</p>
       <h1 id="d-naslov">Namizni tenis, znanost in zgodovina</h1>
+      <p class="podpis"><span>prof. dr. Miran Kondrič</span><span>Fakulteta za šport, Univerza v Ljubljani</span></p>
       <div class="stolpca" id="d-besedilo">
         <p>Na tej strani zbiram svoje knjige, znanstvene objave in zapise o zgodovini slovenskega namiznega tenisa.</p>
       </div>
     </div>
   </article>
 
+  <!-- ============ ZADNJE NOVICE ============ -->
+  <section class="wrap domov-sekcija" id="d-novo" aria-labelledby="novo-naslov" hidden>
+    <div class="rubrika"><h2 id="novo-naslov">Zadnje novice</h2><a class="vec" href="novice.html">Vse novice →</a></div>
+    <div class="novice-mreza" id="d-novo-mreza"></div>
+  </section>
+
   <!-- ============ PREDALI ============ -->
   <section class="wrap domov-sekcija" aria-labelledby="predali-naslov">
-    <div class="rubrika"><h2 id="predali-naslov">Predali</h2></div>
+    <div class="rubrika"><h2 id="predali-naslov">V tej izdaji</h2></div>
     <nav class="predali-kazalo" aria-labelledby="predali-naslov">
       <a href="literatura.html"><strong>Literatura</strong><span>Knjige in priročniki, nekatere za branje na spletu.</span></a>
       <a href="znanost.html"><strong>Znanost</strong><span>Znanstvene objave z iskalnikom in citati.</span></a>
@@ -102,64 +86,48 @@
     </nav>
   </section>
 
-  <!-- ============ NOVO (zadnji trije projekti) ============ -->
-  <section class="wrap domov-sekcija" id="d-novo" aria-labelledby="novo-naslov" hidden>
-    <div class="rubrika"><h2 id="novo-naslov">Novo</h2></div>
-    <div class="kartice" id="d-novo-mreza"></div>
-    <p class="domov-vec"><a href="projekti.html">Vsi projekti</a></p>
-  </section>
-
   <!-- ============ IZ ZNANOSTI (zadnje tri objave) ============ -->
   <section class="wrap domov-sekcija" id="d-znanost" aria-labelledby="znanost-naslov" hidden>
-    <div class="rubrika"><h2 id="znanost-naslov">Iz znanosti</h2></div>
+    <div class="rubrika"><h2 id="znanost-naslov">Iz znanosti</h2><a class="vec" href="znanost.html">Vse objave →</a></div>
     <ol class="domov-znanost" id="d-znanost-seznam"></ol>
-    <p class="domov-vec"><a href="znanost.html">Vse objave</a></p>
   </section>
 
-  <!-- ============ O AVTORJU ============ -->
-  <section id="o-avtorju" class="wrap" style="padding-top:6rem" aria-labelledby="avtor-naslov">
-    <div class="avtor">
-      <h2 id="avtor-naslov">O avtorju</h2>
-      <div class="besedilo">
-        <div id="d-avtor">
-          <p>Rodil sem se leta 1960 v Murski Soboti. Sem redni profesor na Fakulteti za šport Univerze v Ljubljani.</p>
-        </div>
-        <ol class="casovnica" id="d-casovnica"></ol>
+  <!-- ============ O AVTORJU (napovednik) ============ -->
+  <section class="wrap domov-sekcija" aria-labelledby="avtor-naslov">
+    <div class="avtor-napovednik">
+      <figure class="okvir"><img id="d-avtor-slika" src="slike/vsebina/miran-kondric.webp" alt="Miran Kondrič" width="663" height="818" loading="lazy"></figure>
+      <div>
+        <p class="oznaka">O avtorju</p>
+        <h2 id="avtor-naslov">prof. dr. Miran Kondrič</h2>
+        <p id="d-avtor-kratko">Redni profesor na Fakulteti za šport Univerze v Ljubljani.</p>
+        <a class="preberi" href="o-avtorju.html">Več o avtorju</a>
       </div>
     </div>
   </section>
 </main>
 
+<!-- NOGA -->
 <footer class="noga" id="kontakt">
   <div class="wrap">
     <div class="noga-mreza">
+      <div class="noga-ime">
+        <img src="slike/lopar.svg" alt="" width="280" height="130" loading="lazy">
+        <div><strong>Miran Kondrič</strong><p class="geslo">Namizni tenis<span aria-hidden="true">·</span>Znanost<span aria-hidden="true">·</span>Zgodovina</p></div>
+      </div>
       <div>
-        <h2>Pišite mi</h2>
-        <p>Za vprašanja o knjigah, projektih ali zgodovini namiznega tenisa.</p>
-        <a class="email" href="mailto:miran.kondric@fsp.uni-lj.si">miran.kondric@fsp.uni-lj.si</a>
+        <h3>Pišite mi</h3>
+        <p><a class="email" href="mailto:miran.kondric@fsp.uni-lj.si">miran.kondric@fsp.uni-lj.si</a></p>
       </div>
       <div>
         <h3>Naslov</h3>
         <p>Univerza v Ljubljani<br>Fakulteta za šport<br>Gortanova 22<br>1000 Ljubljana</p>
       </div>
-      <div>
-        <h3>Predali</h3>
-        <ul class="noga-predali">
-            <li><a href="literatura.html">Literatura</a></li>
-            <li><a href="znanost.html">Znanost</a></li>
-            <li><a href="zgodovina.html">Zgodovina</a></li>
-            <li><a href="para-nt.html"><span translate="no">Para NT</span></a></li>
-            <li><a href="nt-ndd.html"><span translate="no">NT</span> in <span translate="no">NDD</span></a></li>
-            <li><a href="nt-studenti.html"><span translate="no">NT</span> in študenti</a></li>
-            <li><a href="projekti.html">Projekti</a></li>
-            <li><a href="pravila.html">Pravila</a></li>
-            <li><a href="povezave.html">Povezave</a></li>
-        </ul>
-      </div>
     </div>
-    <div class="spodaj"><span>© <span class="leto-zdaj">2026</span> Miran Kondrič</span><a href="#">Na vrh</a></div>
+    <div class="spodaj"><span>© <span class="leto-zdaj">2026</span> Miran Kondrič</span><a href="#glava">Na vrh ↑</a></div>
   </div>
+  <div class="noga-pas" aria-hidden="true"></div>
 </footer>
+<!-- /NOGA -->
 
 <script src="js/lib/marked-18.1.3.js"></script>
 <script src="js/lib/purify-3.4.17.min.js"></script>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>O avtorju — Miran Kondrič</title>
+<meta name="description" content="prof. dr. Miran Kondrič, Fakulteta za šport Univerze v Ljubljani: kratek življenjepis in povezave.">
+<link rel="preload" href="pisave/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="pisave/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="vsebina/avtor.json" as="fetch" crossorigin="anonymous">
+</head>
+<body data-stran="avtor" class="cakam">
+
+<!-- GLAVA -->
+<a class="preskoci" href="#vsebina-strani">Preskoči na vsebino</a>
+<header class="glava" id="glava">
+  <div class="wrap">
+    <div class="glava-datum"><span class="kraj">Ljubljana · Radenci</span><time class="danes"></time></div>
+    <div class="glava-vrh">
+      <div>
+        <a class="ime" href="index.html">Miran Kondrič</a>
+        <p class="geslo">Namizni tenis<span aria-hidden="true">·</span>Znanost<span aria-hidden="true">·</span>Zgodovina</p>
+      </div>
+      <img class="glava-risba" src="slike/lopar.svg" alt="" width="280" height="130">
+    </div>
+  </div>
+  <button class="meni-gumb" type="button" aria-expanded="false" aria-controls="meni"><span class="crte" aria-hidden="true"><i></i><i></i></span>Meni</button>
+  <nav class="meni" id="meni" aria-label="Glavna navigacija">
+    <ul class="wrap">
+      <li><a href="index.html">Domov</a></li>
+      <li><a href="novice.html">Novice</a></li>
+      <li><a href="literatura.html">Literatura</a></li>
+      <li><a href="znanost.html">Znanost</a></li>
+      <li><a href="zgodovina.html">Zgodovina</a></li>
+      <li><a href="para-nt.html"><span translate="no">Para NT</span></a></li>
+      <li><a href="nt-ndd.html"><span translate="no">NT</span> in <span translate="no">NDD</span></a></li>
+      <li><a href="nt-studenti.html"><span translate="no">NT</span> in študenti</a></li>
+      <li><a href="projekti.html">Projekti</a></li>
+      <li><a href="pravila.html">Pravila</a></li>
+      <li><a href="povezave.html">Povezave</a></li>
+      <li><a href="o-avtorju.html" aria-current="page">O avtorju</a></li>
+    </ul>
+  </nav>
+</header>
+<!-- /GLAVA -->
+
+<main class="wrap" id="vsebina-strani">
+  <header class="naslovje">
+    <p class="oznaka" id="a-oznaka">O meni</p>
+    <h1 id="a-naslov">O avtorju</h1>
+  </header>
+  <div class="avtor-mreza">
+    <div>
+      <div class="avtor-besedilo" id="a-besedilo"><p class="prazno">Nalagam vsebino …</p></div>
+      <section class="avtor-casovnica" id="a-casovnica-ovoj" aria-labelledby="casovnica-naslov" hidden>
+        <p class="oznaka" id="casovnica-naslov">Življenjepis v letnicah</p>
+        <ol class="casovnica" id="a-casovnica"></ol>
+      </section>
+    </div>
+    <div class="avtor-portret">
+      <figure class="okvir">
+        <img id="a-slika" src="slike/vsebina/miran-kondric.webp" alt="prof. dr. Miran Kondrič" width="663" height="818">
+        <figcaption id="a-podnapis">prof. dr. Miran Kondrič</figcaption>
+      </figure>
+    </div>
+  </div>
+  <section class="avtor-povezave" id="a-povezave-ovoj" aria-labelledby="povezave-naslov" hidden>
+    <div class="rubrika"><h2 id="povezave-naslov">Več o mojem delu</h2></div>
+    <ul class="urednisko" id="a-povezave"></ul>
+  </section>
+  <figure class="avtor-risba" aria-hidden="true"><img src="slike/goricko.png" alt="" width="1023" height="735" loading="lazy"></figure>
+</main>
+
+<!-- NOGA -->
+<footer class="noga" id="kontakt">
+  <div class="wrap">
+    <div class="noga-mreza">
+      <div class="noga-ime">
+        <img src="slike/lopar.svg" alt="" width="280" height="130" loading="lazy">
+        <div><strong>Miran Kondrič</strong><p class="geslo">Namizni tenis<span aria-hidden="true">·</span>Znanost<span aria-hidden="true">·</span>Zgodovina</p></div>
+      </div>
+      <div>
+        <h3>Pišite mi</h3>
+        <p><a class="email" href="mailto:miran.kondric@fsp.uni-lj.si">miran.kondric@fsp.uni-lj.si</a></p>
+      </div>
+      <div>
+        <h3>Naslov</h3>
+        <p>Univerza v Ljubljani<br>Fakulteta za šport<br>Gortanova 22<br>1000 Ljubljana</p>
+      </div>
+    </div>
+    <div class="spodaj"><span>© <span class="leto-zdaj">2026</span> Miran Kondrič</span><a href="#glava">Na vrh ↑</a></div>
+  </div>
+  <div class="noga-pas" aria-hidden="true"></div>
+</footer>
+<!-- /NOGA -->
+
+<script src="js/lib/marked-18.1.3.js"></script>
+<script src="js/lib/purify-3.4.17.min.js"></script>
+<script src="js/skupno.js"></script>
+<script src="js/vsebina.js"></script>
+<!-- Statistika obiskov (Vercel Web Analytics, brez piškotkov) -->
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

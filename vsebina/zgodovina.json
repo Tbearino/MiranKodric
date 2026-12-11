@@ -1,5 +1,100 @@
 {
-  "uvod": "Pregled pomembnih dosežkov in letnic slovenskega namiznega tenisa.",
+  "oznaka": "Arhiv · Časovnica · Zapisi",
+  "naslov": "Zgodovina namiznega tenisa",
+  "podnaslov": "Od salonske igre do olimpijskega športa",
+  "uvod": "Namizni tenis se je iz družabne igre v viktorijanski Angliji razvil v enega najhitrejših športov na svetu. Ob Muri so ga igrali že v dvajsetih letih prejšnjega stoletja, maja 1930 pa je Murska Sobota gostila prvo državno prvenstvo.",
+  "glavna_slika": "",
+  "glavna_podnapis": "",
+  "glavna_vir": "",
+  "casovnica": [
+    {
+      "leto": "1890-ih",
+      "naslov": "Salonska igra v Angliji",
+      "opis": "Namizni tenis se razvije kot družabna igra v viktorijanski Angliji."
+    },
+    {
+      "leto": "1926",
+      "naslov": "Ustanovljena ITTF",
+      "opis": "Mednarodna namiznoteniška zveza; decembra istega leta prvo svetovno prvenstvo v Londonu."
+    },
+    {
+      "leto": "1930",
+      "naslov": "Prvo državno prvenstvo",
+      "opis": "Maja v Murski Soboti. Posamično zmaga Janez Nemec, igralec ŠK Mura."
+    },
+    {
+      "leto": "1988",
+      "naslov": "Olimpijske igre v Seulu",
+      "opis": "Namizni tenis prvič v olimpijskem programu."
+    },
+    {
+      "leto": "2025",
+      "naslov": "Knjiga o Janezu Nemcu",
+      "opis": "Prvo delo, ki v celoti predstavi življenje prvega državnega prvaka."
+    }
+  ],
+  "fotografije": [
+    {
+      "slika": "/slike/naslovna.jpg",
+      "podnapis": "Igralca namiznega tenisa, Murska Sobota, trideseta leta.",
+      "vir": "Zasebni arhiv Jožeta Nemca"
+    },
+    {
+      "slika": "/slike/vsebina/arhiv-zeist-1965.webp",
+      "podnapis": "Trening nizozemske reprezentance, Zeist, 1965.",
+      "vir": "Jack de Nijs / Anefo, Nationaal Archief, CC0"
+    }
+  ],
+  "citat": "Poleg športa me vleče zgodovina Prekmurja: kraji, ljudje in zgodbe, ki bi se brez zapisa izgubile.",
+  "citat_avtor": "Miran Kondrič",
+  "mejniki": [
+    {
+      "leto": "1926",
+      "opis": "Ustanovitev ITTF in prvo svetovno prvenstvo"
+    },
+    {
+      "leto": "1930",
+      "opis": "Prvo državno prvenstvo, Murska Sobota"
+    },
+    {
+      "leto": "1960",
+      "opis": "Prvič na paralimpijskih igrah, Rim"
+    },
+    {
+      "leto": "1988",
+      "opis": "Olimpijski šport, Seul"
+    },
+    {
+      "leto": "2000",
+      "opis": "Žogica s premerom 40 mm"
+    },
+    {
+      "leto": "2001",
+      "opis": "Igra do 11 točk"
+    }
+  ],
+  "arhiv": [
+    {
+      "slika": "/slike/izrezek-1.png",
+      "podnapis": "Časopisni izrezek",
+      "vir": ""
+    },
+    {
+      "slika": "/slike/izrezek-2.png",
+      "podnapis": "Časopisni izrezek",
+      "vir": ""
+    },
+    {
+      "slika": "/slike/izrezek-3.png",
+      "podnapis": "Časopisni izrezek",
+      "vir": ""
+    },
+    {
+      "slika": "/slike/naslovna.jpg",
+      "podnapis": "Murska Sobota, trideseta leta",
+      "vir": "Zasebni arhiv Jožeta Nemca"
+    }
+  ],
   "poglavja": [
     {
       "naslov": "Zgodovina",

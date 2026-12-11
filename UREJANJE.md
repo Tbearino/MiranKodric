@@ -62,3 +62,17 @@ Kratice (NT, NDD, Para NT) so v meniju označene, da jih brskalnik ne prevaja. V
 - Povezave `javascript:` in slike s tujih strani se ne prikažejo.
 - Prijava: CSRF zaščita, žeton gre samo oknu urejevalnika, dostop samo dovoljenim uporabnikom.
 - Oba GitHub računa naj imata vklopljeno dvostopenjsko preverjanje (2FA).
+
+
+## Glava, meni in noga (dizajn 2026)
+
+Glava, meni in noga so v vseh straneh enaki. Urejaš jih na enem mestu:
+`scripts/sestavi_strani.py` (seznam MENI, e-naslov, naslov), nato poženeš
+
+    python3 scripts/sestavi_strani.py
+
+in skripta jih prepiše v vse strani.
+
+- Barve in pisave: na vrhu `style.css`. Pisave so na našem strežniku (mapa `pisave/`), brez Googla.
+- Nove strani: `o-avtorju.html` (vsebina/avtor.json), `novice.html` (vsebina/novice.json + samodejno NT in NDD, študenti, projekti), `zapis.html?z=…` (zapis z lastnim besedilom).
+- Fotografije ostanejo v naravnih barvah; pri tujih fotografijah vedno izpolni polje »Vir« (avtor in licenca).

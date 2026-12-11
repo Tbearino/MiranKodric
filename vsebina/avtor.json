@@ -1,0 +1,51 @@
+{
+  "oznaka": "O meni",
+  "naslov": "O avtorju",
+  "besedilo": "Rodil sem se leta 1960 v Murski Soboti. Sem redni profesor na Fakulteti za šport Univerze v Ljubljani, kjer vodim predmete Igre z loparji, Namizni tenis in Badminton.\n\nOd leta 1997 sem član znanstvene komisije Mednarodne namiznoteniške zveze. Predaval sem v Kölnu, Bochumu, Splitu in Celovcu, dolga leta pa sem skrbel za kondicijsko pripravo Bojana Tokiča.\n\nPoleg športa me vleče zgodovina Prekmurja: kraji, ljudje in zgodbe, ki bi se brez zapisa izgubile.",
+  "slika": "/slike/vsebina/miran-kondric.webp",
+  "podnapis": "prof. dr. Miran Kondrič",
+  "casovnica": [
+    {
+      "leto": "1960",
+      "dogodek": "Rojen v Murski Soboti"
+    },
+    {
+      "leto": "1995–1999",
+      "dogodek": "Direktor Zavoda za šport Slovenije"
+    },
+    {
+      "leto": "1997",
+      "dogodek": "Član znanstvene komisije ITTF"
+    },
+    {
+      "leto": "2000",
+      "dogodek": "Doktorat iz kinezioloških znanosti, Zagreb"
+    },
+    {
+      "leto": "2014",
+      "dogodek": "Redni profesor, Fakulteta za šport UL"
+    }
+  ],
+  "povezave": [
+    {
+      "naslov": "Moje znanstvene objave",
+      "opis": "Članki, citati in povzetki z iskalnikom",
+      "povezava": "znanost.html"
+    },
+    {
+      "naslov": "Knjige in priročniki",
+      "opis": "Tudi knjiga o Janezu Nemcu za branje na spletu",
+      "povezava": "literatura.html"
+    },
+    {
+      "naslov": "Projekti",
+      "opis": "Kaj se dogaja v namiznem tenisu",
+      "povezava": "projekti.html"
+    },
+    {
+      "naslov": "Zgodovina namiznega tenisa",
+      "opis": "Časovnica, fotografije in zapisi",
+      "povezava": "zgodovina.html"
+    }
+  ]
+}

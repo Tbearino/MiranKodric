@@ -1,0 +1,27 @@
+{
+  "uvod": "Aktualno, zanimivo in iz zgodovine namiznega tenisa.",
+  "zapisi": [
+    {
+      "naslov": "Izšla je knjiga o Janezu Nemcu, prvem državnem prvaku",
+      "datum": "",
+      "kategorija": "Zgodovina",
+      "izpostavljeno": true,
+      "opis": "Prvo delo, ki v celoti predstavi življenje Janeza Nemca in z njim razvoj namiznega tenisa v Prekmurju. Knjigo lahko v celoti preberete na spletu.",
+      "slika": "/slike/naslovna.jpg",
+      "povezava": "knjiga.html",
+      "besedilo": "",
+      "objavljeno": true
+    },
+    {
+      "naslov": "Murska Sobota, maj 1930: prvo državno prvenstvo",
+      "datum": "",
+      "kategorija": "Zgodovina",
+      "izpostavljeno": false,
+      "opis": "Maja 1930 je v Murski Soboti potekalo prvo državno prvenstvo v namiznem tenisu. Posamično ga je dobil Janez Nemec, igralec Športnega kluba Mura.",
+      "slika": "/slike/izrezek-1.png",
+      "povezava": "zgodovina.html",
+      "besedilo": "",
+      "objavljeno": true
+    }
+  ]
+}
