@@ -2,10 +2,10 @@
   "oznaka": "Arhiv · Časovnica · Zapisi",
   "naslov": "Zgodovina namiznega tenisa",
   "podnaslov": "Od salonske igre do olimpijskega športa",
-  "uvod": "Namizni tenis se je iz družabne igre v viktorijanski Angliji razvil v enega najhitrejših športov na svetu. Ob Muri so ga igrali že v dvajsetih letih prejšnjega stoletja, maja 1930 pa je Murska Sobota gostila prvo državno prvenstvo.",
-  "glavna_slika": "",
-  "glavna_podnapis": "",
-  "glavna_vir": "",
+  "uvod": "Namizni tenis ima bogato zgodovino, ki sega v konec 19. stoletja. Iz družabne igre v viktorijanski Angliji se je razvil v enega najhitrejših športov na svetu. Ob Muri so ga igrali že v dvajsetih letih, maja 1930 pa je Murska Sobota gostila prvo državno prvenstvo.",
+  "glavna_slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Match_Yuan_x_Bello_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_04.jpg/1920px-Match_Yuan_x_Bello_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_04.jpg",
+  "glavna_podnapis": "Olimpijske igre Pariz 2024, Arena Sud.",
+  "glavna_vir": "Daieuxetdailleurs, Wikimedia Commons, CC BY 4.0",
   "casovnica": [
     {
       "leto": "1890-ih",
@@ -35,14 +35,14 @@
   ],
   "fotografije": [
     {
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Tafeltennis_te_Utrecht_Chilich_en_Hagenaren%2C_Bestanddeelnr_904-4449.jpg/960px-Tafeltennis_te_Utrecht_Chilich_en_Hagenaren%2C_Bestanddeelnr_904-4449.jpg",
+      "podnapis": "Tekma v Utrechtu, februar 1951.",
+      "vir": "Nationaal Archief, Wikimedia Commons, CC0"
+    },
+    {
       "slika": "/slike/naslovna.jpg",
       "podnapis": "Igralca namiznega tenisa, Murska Sobota, trideseta leta.",
       "vir": "Zasebni arhiv Jožeta Nemca"
-    },
-    {
-      "slika": "/slike/vsebina/arhiv-zeist-1965.webp",
-      "podnapis": "Trening nizozemske reprezentance, Zeist, 1965.",
-      "vir": "Jack de Nijs / Anefo, Nationaal Archief, CC0"
     }
   ],
   "citat": "Poleg športa me vleče zgodovina Prekmurja: kraji, ljudje in zgodbe, ki bi se brez zapisa izgubile.",
@@ -75,24 +75,34 @@
   ],
   "arhiv": [
     {
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nederlandse_Studentenkampioenschappen%2C_tafeltennissen%2C_Bestanddeelnr_919-0500.jpg/960px-Nederlandse_Studentenkampioenschappen%2C_tafeltennissen%2C_Bestanddeelnr_919-0500.jpg",
+      "podnapis": "Študentsko prvenstvo Nizozemske, 1966",
+      "vir": "Ron Kroon for Anefo, Wikimedia Commons, CC0"
+    },
+    {
       "slika": "/slike/izrezek-1.png",
-      "podnapis": "Časopisni izrezek",
+      "podnapis": "Vabilo na ustanovni občni zbor ŠK Mura, 1924",
       "vir": ""
+    },
+    {
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Xx1088_-_Table_tennis_during_Seoul_Paralympics_-_3b_-_Scan.jpg/960px-Xx1088_-_Table_tennis_during_Seoul_Paralympics_-_3b_-_Scan.jpg",
+      "podnapis": "Paralimpijske igre Seul, 1988",
+      "vir": "neznan avtor, Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+      "slika": "/slike/vsebina/arhiv-zeist-1965.webp",
+      "podnapis": "Trening v Zeistu, 1965",
+      "vir": "Jack de Nijs / Anefo, Nationaal Archief, CC0"
+    },
+    {
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bulgaars_elftal_in_Kamen_voor_WK_74_Bulgaarse_spelers_tafeltennissen%2C_Bestanddeelnr_927-2530.jpg/960px-Bulgaars_elftal_in_Kamen_voor_WK_74_Bulgaarse_spelers_tafeltennissen%2C_Bestanddeelnr_927-2530.jpg",
+      "podnapis": "Bolgarski reprezentanti ob namizni tenis mizi, 1974",
+      "vir": "Rob Mieremet / Anefo, Wikimedia Commons, CC0"
     },
     {
       "slika": "/slike/izrezek-2.png",
-      "podnapis": "Časopisni izrezek",
+      "podnapis": "Časopisni izrezek, Murska Sobota",
       "vir": ""
-    },
-    {
-      "slika": "/slike/izrezek-3.png",
-      "podnapis": "Časopisni izrezek",
-      "vir": ""
-    },
-    {
-      "slika": "/slike/naslovna.jpg",
-      "podnapis": "Murska Sobota, trideseta leta",
-      "vir": "Zasebni arhiv Jožeta Nemca"
     }
   ],
   "poglavja": [

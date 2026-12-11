@@ -16,7 +16,8 @@
 
 <!-- GLAVA -->
 <a class="preskoci" href="#vsebina-strani">Preskoči na vsebino</a>
-<header class="glava" id="glava">
+<div class="ozadje-pokrajina" aria-hidden="true"><img src="slike/goricko.png" alt=""></div>
+<header class="glava naslovnica" id="glava">
   <div class="wrap">
     <div class="glava-datum"><span class="kraj">Ljubljana · Radenci</span><time class="danes"></time></div>
     <div class="glava-vrh">
@@ -27,7 +28,6 @@
       <img class="glava-risba" src="slike/lopar.svg" alt="" width="280" height="130">
     </div>
   </div>
-  <button class="meni-gumb" type="button" aria-expanded="false" aria-controls="meni"><span class="crte" aria-hidden="true"><i></i><i></i></span>Meni</button>
   <nav class="meni" id="meni" aria-label="Glavna navigacija">
     <ul class="wrap">
       <li><a href="index.html" aria-current="page">Domov</a></li>
@@ -48,25 +48,33 @@
 <!-- /GLAVA -->
 
 <main id="vsebina-strani">
-  <!-- ============ UVOD (ureja se v urejevalniku: Domača stran) ============ -->
-  <article class="wrap vodilni">
-    <figure class="okvir">
-      <img id="d-slika" src="slike/naslovna.jpg" alt="" width="898" height="1360">
-      <figcaption id="d-podnapis"></figcaption>
-    </figure>
-    <div>
-      <p class="oznaka" id="d-oznaka">Dobrodošli</p>
-      <h1 id="d-naslov">Namizni tenis, znanost in zgodovina</h1>
-      <p class="podpis"><span>prof. dr. Miran Kondrič</span><span>Fakulteta za šport, Univerza v Ljubljani</span></p>
-      <div class="stolpca" id="d-besedilo">
-        <p>Na tej strani zbiram svoje knjige, znanstvene objave in zapise o zgodovini slovenskega namiznega tenisa.</p>
+  <!-- ============ PRVA STRAN: vodilni članek + stolpec z novicami ============ -->
+  <div class="wrap prva-stran">
+    <article class="vodilni">
+      <figure class="okvir">
+        <img id="d-slika" src="slike/naslovna.jpg" alt="" width="898" height="1360">
+        <figcaption id="d-podnapis"></figcaption>
+      </figure>
+      <div>
+        <p class="oznaka" id="d-oznaka">Dobrodošli</p>
+        <h1 id="d-naslov">Namizni tenis, znanost in zgodovina</h1>
+        <p class="podpis"><span>prof. dr. Miran Kondrič</span><span>Fakulteta za šport, Univerza v Ljubljani</span></p>
+        <div class="stolpca" id="d-besedilo">
+          <p>Na tej strani zbiram svoje knjige, znanstvene objave in zapise o zgodovini slovenskega namiznega tenisa.</p>
+        </div>
+        <a class="preberi" href="literatura.html">Knjiga o Janezu Nemcu</a>
       </div>
-    </div>
-  </article>
+    </article>
+    <aside class="stranski-stolpec" id="d-novo" aria-labelledby="novo-naslov" hidden>
+      <h2 class="trak" id="novo-naslov">Zadnje novice</h2>
+      <ol class="kratke-novice" id="d-novo-seznam"></ol>
+      <a class="preberi" href="novice.html">Vse novice</a>
+    </aside>
+  </div>
 
-  <!-- ============ ZADNJE NOVICE ============ -->
-  <section class="wrap domov-sekcija" id="d-novo" aria-labelledby="novo-naslov" hidden>
-    <div class="rubrika"><h2 id="novo-naslov">Zadnje novice</h2><a class="vec" href="novice.html">Vse novice →</a></div>
+  <!-- ============ IZ RUBRIK (novice s fotografijami) ============ -->
+  <section class="wrap domov-sekcija" id="d-rubrike" aria-labelledby="rubrike-naslov" hidden>
+    <div class="rubrika"><h2 id="rubrike-naslov">Iz rubrik</h2><a class="vec" href="novice.html">Novice in zapisi →</a></div>
     <div class="novice-mreza" id="d-novo-mreza"></div>
   </section>
 

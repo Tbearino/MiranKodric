@@ -92,8 +92,17 @@
       const prviOdstavek = String(avtor.besedilo || '').split(/\n{2,}/)[0];
       if (prviOdstavek) $('d-avtor-kratko').replaceChildren(...md(prviOdstavek, true));
 
-      const novi = nov.vse.slice(0, 3);
-      if (novi.length) { $('d-novo').hidden = false; $('d-novo-mreza').replaceChildren(...novi.map(k => kartica(k))); }
+      const kratke = nov.vse.slice(0, 6);
+      if (kratke.length) {
+        $('d-novo').hidden = false;
+        $('d-novo-seznam').replaceChildren(...kratke.map(n => {
+          const vsebina = [n.kategorija ? el('span', { class: 'kategorija', text: n.kategorija }) : null,
+            el('strong', { text: n.naslov }), n.datum ? el('time', { datetime: n.datum, text: datumSl(n.datum) }) : null];
+          return el('li', {}, varnaPovezava(n.povezava) ? povezava(n.povezava, vsebina) : el('span', {}, vsebina));
+        }));
+      }
+      const zSliko = nov.vse.filter(n => varnaSlika(n.slika)).slice(0, 3);
+      if (zSliko.length) { $('d-rubrike').hidden = false; $('d-novo-mreza').replaceChildren(...zSliko.map(k => kartica(k))); }
       const clanki = (zn.objave || []).filter(o => o.citat).sort(poDatumu).slice(0, 3);
       if (clanki.length) {
         $('d-znanost').hidden = false;

@@ -41,9 +41,11 @@ def glava(stran: str) -> str:
         tok = ' aria-current="page"' if sid == aktivna else ""
         vrstice.append(f'      <li><a href="{href}"{tok}>{ime}</a></li>')
     meni = "\n".join(vrstice)
+    razred = "glava naslovnica" if stran == "domov" else "glava"
     return f'''<!-- GLAVA -->
 <a class="preskoci" href="#vsebina-strani">Preskoči na vsebino</a>
-<header class="glava" id="glava">
+<div class="ozadje-pokrajina" aria-hidden="true"><img src="slike/goricko.png" alt=""></div>
+<header class="{razred}" id="glava">
   <div class="wrap">
     <div class="glava-datum"><span class="kraj">Ljubljana · Radenci</span><time class="danes"></time></div>
     <div class="glava-vrh">
@@ -54,7 +56,6 @@ def glava(stran: str) -> str:
       <img class="glava-risba" src="slike/lopar.svg" alt="" width="280" height="130">
     </div>
   </div>
-  <button class="meni-gumb" type="button" aria-expanded="false" aria-controls="meni"><span class="crte" aria-hidden="true"><i></i><i></i></span>Meni</button>
   <nav class="meni" id="meni" aria-label="Glavna navigacija">
     <ul class="wrap">
 {meni}
@@ -104,8 +105,8 @@ def obdelaj(pot: Path):
     if "pisave/playfair" not in html:
         html = html.replace('<link rel="stylesheet" href="style.css">', PISAVE + '\n<link rel="stylesheet" href="style.css">', 1)
 
-    # stara pokrajina v ozadju (parallax) gre ven
-    html = re.sub(r'<div class="ozadje-pokrajina"[\s\S]*?</div>\n?', "", html)
+    # pokrajina v ozadju je del glave (spodaj); stare odstranimo
+    html = re.sub(r'<div class="ozadje-pokrajina"[^\n]*?</div>\n?', "", html)
 
     # glava
     if "<!-- GLAVA -->" in html:

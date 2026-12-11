@@ -31,6 +31,7 @@
   const varnaSlika = (pot) => {
     if (typeof pot !== 'string') return '';
     const p = pot.trim().replace(/^\//, '');
+    if (/^https:\/\/(upload|thumb)\.wikimedia\.org\/[\w\-./%(),~]+\.(jpe?g|png|webp)$/i.test(pot.trim())) return pot.trim(); // fotografije z Wikimedie
     const ok = /^slike\/[\w\-./% ]+\.(jpe?g|png|webp|gif|avif)$/i.test(p) || /^knjiga\/[a-z0-9-]+\/naslovnica\.webp$/.test(p);
     return ok && !p.includes('..') ? p : '';
   };
@@ -101,6 +102,29 @@
     const nastavi = (odprt) => { meni.classList.toggle('odprt', odprt); gumb.setAttribute('aria-expanded', String(odprt)); };
     gumb.addEventListener('click', () => nastavi(gumb.getAttribute('aria-expanded') !== 'true'));
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && meni.classList.contains('odprt')) { nastavi(false); gumb.focus(); } });
+  }
+
+  /* Na telefonu je meni ena drsna vrstica: trenutni predal naj bo viden */
+  const trenutni = document.querySelector('.meni a[aria-current]');
+  if (trenutni && meni && meni.scrollWidth > meni.clientWidth) {
+    meni.scrollLeft = trenutni.offsetLeft - (meni.clientWidth - trenutni.offsetWidth) / 2;
+  }
+
+  /* ---------- Gričevje v ozadju (nežen parallax) ---------- */
+  const pokrajina = document.querySelector('.ozadje-pokrajina img');
+  if (pokrajina) {
+    pokrajina.addEventListener('error', () => pokrajina.parentElement.remove(), { once: true });
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      let caka = false;
+      addEventListener('scroll', () => {
+        if (caka) return; caka = true;
+        requestAnimationFrame(() => {
+          const y = Math.min(scrollY * 0.1, innerHeight * 0.5);
+          pokrajina.style.transform = `translate3d(-50%, ${-y}px, 0)`;
+          caka = false;
+        });
+      }, { passive: true });
+    }
   }
 
   /* Strani brez vsebin iz urejevalnika (npr. knjiga) se pokažejo takoj */
