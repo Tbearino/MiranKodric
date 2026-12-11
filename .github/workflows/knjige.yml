@@ -21,13 +21,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
 
       - name: Orodja za PDF
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils
-          pip install --quiet pillow==11.0.0
+          python -m pip install --quiet pillow==11.3.0
 
       - name: LibreOffice (samo za Word datoteke)
         run: |
@@ -36,7 +40,7 @@ jobs:
           fi
 
       - name: Pripravi strani
-        run: python3 scripts/pretvori_knjige.py
+        run: python scripts/pretvori_knjige.py
 
       - name: Shrani strani v repozitorij
         run: |
