@@ -15,6 +15,24 @@
 | `api/ogledi.js` | Števec ogledov knjige. |
 | `vercel.json` | Varnostne glave strani. |
 
+## Nova knjiga z bralnikom
+
+1. V urejevalniku: Literatura → dodaj knjigo → polje **Knjiga za branje na spletu** → naloži PDF (ali Word).
+2. Ime datoteke naj bo kratko, brez šumnikov, npr. `nova-knjiga.pdf`. Velikost do 25 MB.
+3. GitHub Action (`.github/workflows/knjige.yml`) v nekaj minutah pripravi strani v `knjiga/<ime>/`.
+4. Knjiga se odpre na `knjiga.html?k=<ime>`, povezava v Literaturi se nastavi sama.
+5. Kazalo: v urejevalniku dodaj poglavja s številko strani v PDF-ju.
+
+Če se strani ne pripravijo: GitHub → repozitorij → Actions → Priprava knjig za bralnik.
+
+## Statistika obiskov
+
+Vercel → projekt → **Analytics**. Brez piškotkov, zato ni potrebna pasica za piškotke.
+
+## Strojno prevajanje
+
+Kratice (NT, NDD, Para NT) so v meniju označene, da jih brskalnik ne prevaja. V besedilih je bolje pisati polno: »namizni tenis«.
+
 ## Spremenljivke v Vercelu (Settings → Environment Variables)
 
 | Ime | Vrednost |

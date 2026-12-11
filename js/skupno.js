@@ -11,6 +11,8 @@
     { id: 'znanost',    ime: 'Znanost',     href: 'znanost.html' },
     { id: 'zgodovina',  ime: 'Zgodovina',   href: 'zgodovina.html' },
     { id: 'para',       ime: 'Para NT',     href: 'para-nt.html' },
+    { id: 'ndd',        ime: 'NT in NDD',   href: 'nt-ndd.html' },
+    { id: 'studenti',   ime: 'NT in študenti', href: 'nt-studenti.html' },
     { id: 'projekti',   ime: 'Projekti',    href: 'projekti.html' },
     { id: 'pravila',    ime: 'Pravila',     href: 'pravila.html' },
     { id: 'povezave',   ime: 'Povezave',    href: 'povezave.html' }
@@ -43,7 +45,8 @@
   const varnaSlika = (pot) => {
     if (typeof pot !== 'string') return '';
     const p = pot.trim().replace(/^\//, '');
-    return /^slike\/[\w\-./% ]+\.(jpe?g|png|webp|gif|avif)$/i.test(p) && !p.includes('..') ? p : '';
+    const ok = /^slike\/[\w\-./% ]+\.(jpe?g|png|webp|gif|avif)$/i.test(p) || /^knjiga\/[a-z0-9-]+\/naslovnica\.webp$/.test(p);
+    return ok && !p.includes('..') ? p : '';
   };
   const zunanja = (url) => /^https?:/i.test(url) && !url.startsWith(location.origin);
   const povezava = (url, vsebina, razred) => {
@@ -137,7 +140,7 @@
   document.querySelectorAll('.leto-zdaj').forEach(e => { e.textContent = new Date().getFullYear(); });
 
   /* Strani brez vsebin iz urejevalnika (npr. knjiga) se pokažejo takoj */
-  if (!document.querySelector('script[src$="vsebina.js"]')) pokazi();
+  if (!document.querySelector('script[src$="vsebina.js"], script[src$="knjiga.js"]')) pokazi();
 
   /* ---------- Okrasne slike: če datoteke ni, jo skrij ---------- */
   document.querySelectorAll('img.risba, .ozadje-pokrajina img').forEach(img => {

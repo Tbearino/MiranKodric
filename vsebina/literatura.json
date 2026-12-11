@@ -9,7 +9,128 @@
       "opis": "Življenje prvega državnega prvaka in razvoj namiznega tenisa v Prekmurju, z izvirnimi fotografijami in časopisnimi viri.",
       "naslovnica": "slike/naslovna.jpg",
       "povezava": "knjiga.html",
-      "bralnik": true
+      "bralnik": true,
+      "kraj": "Radenci",
+      "opis_dolg": "Maja 1930 je v Murski Soboti potekalo prvo državno prvenstvo v namiznem tenisu. Posamično ga je dobil Janez Nemec (1912–2001), igralec domačega Športnega kluba Mura.\n\nKnjiga je prvo delo, ki v celoti predstavi njegovo življenje in z njim razvoj namiznega tenisa v Prekmurju, sto let po prvi omembi te igre ob Muri. Časopisni zapisi so namenoma ohranjeni v izvirnem jeziku in pravopisu.",
+      "kazalo": [
+        {
+          "naslov": "Predgovor",
+          "stran": 8
+        },
+        {
+          "naslov": "Športna dejavnost ob Muri",
+          "stran": 9
+        },
+        {
+          "naslov": "Športni klub Mura",
+          "stran": 10
+        },
+        {
+          "naslov": "Prvi zapisi o namiznem tenisu",
+          "stran": 13
+        },
+        {
+          "naslov": "Koloman Györy",
+          "stran": 15
+        },
+        {
+          "naslov": "Marica Cimperman",
+          "stran": 15
+        },
+        {
+          "naslov": "Erži Jonaš",
+          "stran": 16
+        },
+        {
+          "naslov": "Gabi Kardoš",
+          "stran": 16
+        },
+        {
+          "naslov": "Ludvik Nemec",
+          "stran": 17
+        },
+        {
+          "naslov": "Janez Nemec o začetkih namiznega tenisa",
+          "stran": 18
+        },
+        {
+          "naslov": "Janez Nemec in časopis Düplin",
+          "stran": 20
+        },
+        {
+          "naslov": "Janez Nemec, sourednik časopisa Düplin",
+          "stran": 21
+        },
+        {
+          "naslov": "Janez Nemec o sebi",
+          "stran": 24
+        },
+        {
+          "naslov": "Namizni tenis v Murski Soboti med obema vojnama",
+          "stran": 44
+        },
+        {
+          "naslov": "Prekmurci in razvoj namiznega tenisa",
+          "stran": 46
+        },
+        {
+          "naslov": "Pismo Janeza Nemca Dragu Stepišniku",
+          "stran": 51
+        },
+        {
+          "naslov": "Janez Nemec o Maksu Marinku",
+          "stran": 54
+        },
+        {
+          "naslov": "Športni uspehi Janeza Nemca",
+          "stran": 57
+        },
+        {
+          "naslov": "Galerija namiznoteniških uspehov",
+          "stran": 60
+        },
+        {
+          "naslov": "Foto utrinki iz življenja",
+          "stran": 66
+        },
+        {
+          "naslov": "Janez Nemec in družbena dejavnost",
+          "stran": 71
+        },
+        {
+          "naslov": "Delovanje na VEKŠ-u",
+          "stran": 72
+        },
+        {
+          "naslov": "Razne anekdote",
+          "stran": 73
+        },
+        {
+          "naslov": "Janez Nemec v časopisih",
+          "stran": 75
+        },
+        {
+          "naslov": "Bibliografija v COBISS-u",
+          "stran": 293
+        },
+        {
+          "naslov": "Stvarno kazalo",
+          "stran": 299
+        },
+        {
+          "naslov": "Viri",
+          "stran": 300
+        },
+        {
+          "naslov": "Seznam fotografij",
+          "stran": 301
+        },
+        {
+          "naslov": "Recenziji",
+          "stran": 304
+        }
+      ],
+      "datoteka": ""
     },
     {
       "naslov": "Namizni tenis: vadba z več žogicami",
@@ -19,7 +140,8 @@
       "opis": "",
       "naslovnica": "",
       "povezava": "",
-      "bralnik": false
+      "bralnik": false,
+      "datoteka": ""
     },
     {
       "naslov": "Telesna priprava namiznoteniškega igralca",
@@ -29,7 +151,8 @@
       "opis": "Fakulteta za šport, 118 strani.",
       "naslovnica": "",
       "povezava": "",
-      "bralnik": false
+      "bralnik": false,
+      "datoteka": ""
     }
   ]
 }
