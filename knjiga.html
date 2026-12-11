@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="preload" href="vsebina/literatura.json" as="fetch" crossorigin="anonymous">
 
 <style>
 /* ---------- GLAVA KNJIGE ---------- */
@@ -86,7 +87,9 @@
       <li><a href="literatura.html" aria-current="page">Literatura</a></li>
       <li><a href="znanost.html">Znanost</a></li>
       <li><a href="zgodovina.html">Zgodovina</a></li>
-      <li><a href="para-nt.html">Para NT</a></li>
+      <li><a href="para-nt.html"><span translate="no">Para NT</span></a></li>
+      <li><a href="nt-ndd.html"><span translate="no">NT</span> in <span translate="no">NDD</span></a></li>
+      <li><a href="nt-studenti.html"><span translate="no">NT</span> in študenti</a></li>
       <li><a href="projekti.html">Projekti</a></li>
       <li><a href="pravila.html">Pravila</a></li>
       <li><a href="povezave.html">Povezave</a></li>
@@ -99,19 +102,18 @@
   <!-- ============ O KNJIGI ============ -->
   <div class="wrap knjiga-glava">
     <figure class="okvir">
-      <img src="slike/naslovna.jpg" alt="Naslovnica: dva mlada moška z loparjema za namizni tenis" width="898" height="1360">
+      <img id="k-naslovnica" src="slike/naslovna.jpg" alt="Naslovnica knjige" width="898" height="1360">
     </figure>
     <div class="uvod">
-      <p class="oznaka"><a href="literatura.html">Literatura</a> · Monografija</p>
-      <h1>Janez Nemec, prvi državni prvak v namiznem tenisu</h1>
+      <p class="oznaka"><a href="literatura.html">Literatura</a> · <span id="k-vrsta">Monografija</span></p>
+      <h1 id="k-naslov">Janez Nemec, prvi državni prvak v namiznem tenisu</h1>
       <dl class="podatki">
-        <dt>Avtorja</dt><dd>Miran Kondrič in Jože Nemec</dd>
-        <dt>Izid</dt><dd>Radenci, 2025</dd>
-        <dt>Obseg</dt><dd>308 strani, s fotografijami in časopisnimi viri</dd>
+        <dt>Avtorji</dt><dd id="k-avtorji">Miran Kondrič in Jože Nemec</dd>
+        <dt>Izid</dt><dd id="k-izid">Radenci, 2025</dd>
+        <dt>Obseg</dt><dd id="k-obseg">308 strani</dd>
         <div class="ogledi-vrstica" hidden><dt>Ogledi</dt><dd id="ogledi"></dd></div>
       </dl>
-      <p>Maja 1930 je v Murski Soboti potekalo prvo državno prvenstvo v namiznem tenisu. Posamično ga je dobil Janez Nemec (1912–2001), igralec domačega Športnega kluba Mura.</p>
-      <p>Knjiga je prvo delo, ki v celoti predstavi njegovo življenje in z njim razvoj namiznega tenisa v Prekmurju, sto let po prvi omembi te igre ob Muri. Časopisni zapisi so namenoma ohranjeni v izvirnem jeziku in pravopisu.</p>
+      <div id="k-opis"></div>
       <div class="gumbi">
         <a class="gumb polno" href="#beri">Začni brati</a>
       </div>
@@ -119,7 +121,7 @@
   </div>
 
   <!-- ============ VSEBINA ============ -->
-  <section class="wrap z-risbo" aria-labelledby="vsebina-naslov">
+  <section class="wrap z-risbo" id="k-kazalo-sekcija" aria-labelledby="vsebina-naslov" hidden>
   <img class="risba" src="slike/igralec.png" alt=""
     style="width:min(420px,42vw);aspect-ratio:5/8;object-fit:cover;object-position:left center;left:8%;top:63%;transform:translateY(-50%);opacity:.18;-webkit-mask-image:radial-gradient(closest-side,#000 80%,transparent 100%);mask-image:radial-gradient(closest-side,#000 80%,transparent 100%)">
   <img class="risba" src="slike/igralec.png" alt=""
@@ -161,7 +163,7 @@
       </div>
       <div>
         <h3>Naslov</h3>
-        <p>Fakulteta za šport<br>Gortanova 22<br>1000 Ljubljana</p>
+        <p>Univerza v Ljubljani<br>Fakulteta za šport<br>Gortanova 22<br>1000 Ljubljana</p>
       </div>
       <div>
         <h3>Predali</h3>
@@ -169,7 +171,9 @@
             <li><a href="literatura.html">Literatura</a></li>
             <li><a href="znanost.html">Znanost</a></li>
             <li><a href="zgodovina.html">Zgodovina</a></li>
-            <li><a href="para-nt.html">Para NT</a></li>
+            <li><a href="para-nt.html"><span translate="no">Para NT</span></a></li>
+            <li><a href="nt-ndd.html"><span translate="no">NT</span> in <span translate="no">NDD</span></a></li>
+            <li><a href="nt-studenti.html"><span translate="no">NT</span> in študenti</a></li>
             <li><a href="projekti.html">Projekti</a></li>
             <li><a href="pravila.html">Pravila</a></li>
             <li><a href="povezave.html">Povezave</a></li>
@@ -180,8 +184,12 @@
   </div>
 </footer>
 
+<script src="js/lib/marked-18.1.3.js"></script>
+<script src="js/lib/purify-3.4.17.min.js"></script>
 <script src="js/lib/page-flip-2.0.7.js"></script>
 <script src="js/skupno.js"></script>
 <script src="js/knjiga.js"></script>
+<!-- Statistika obiskov (Vercel Web Analytics, brez piškotkov) -->
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
