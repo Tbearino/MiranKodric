@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Poročilo o obiskih — Miran Kondrič</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.porocilo-ovoj{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem 4rem}
+.porocilo-ovoj h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:.4rem}
+.porocilo-ovoj .pod{color:var(--crnilo-2);margin-bottom:2rem}
+.obrazec{display:grid;gap:1rem;padding:1.4rem;border:1px solid var(--crnilo);outline:1px solid var(--crnilo);outline-offset:-6px;margin-bottom:2.5rem}
+.obrazec label{display:grid;gap:.3rem;font-size:.95rem;color:var(--crnilo-2)}
+.obrazec input{font:inherit;font-size:1rem;padding:.6rem .8rem;border:1px solid var(--crnilo);background:var(--papir);color:var(--crnilo);min-height:44px}
+.vrsta-polj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1rem}
+.hitri{display:flex;flex-wrap:wrap;gap:.5rem}
+.hitri button{font:inherit;font-size:.9rem;cursor:pointer;background:transparent;border:1px solid var(--crta);color:var(--crnilo);padding:.4rem .8rem;min-height:40px}
+.hitri button:hover{border-color:var(--crnilo)}
+#sporocilo{color:var(--vino);min-height:1.5em;margin:0}
+.stevilke{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1rem;margin:1.5rem 0 2.5rem}
+.stevilke div{border-top:3px double var(--crnilo);padding-top:.6rem}
+.stevilke strong{display:block;font-family:var(--display);font-size:2.4rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.stevilke span{color:var(--crnilo-2);font-size:.95rem}
+.razdelek{margin-bottom:2.5rem;break-inside:avoid}
+.razdelek h2{font-weight:400;font-style:italic;font-size:1.6rem;margin-bottom:.8rem}
+.vrstice{list-style:none;margin:0;padding:0;border-top:1px solid var(--crnilo)}
+.vrstice li{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr) 4.5rem;gap:1rem;align-items:center;padding:.45rem 0;border-bottom:1px solid var(--crta);font-size:.98rem}
+@media (max-width:560px){.vrstice li{grid-template-columns:minmax(0,1fr) 4rem}.vrstice .trak{display:none}}
+.vrstice .ime{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trak{height:.55rem;background:var(--papir-2)}
+.trak i{display:block;height:100%;background:var(--crnilo)}
+.vrstice .st{text-align:right;font-variant-numeric:tabular-nums}
+.opomba{font-size:.88rem;color:var(--crnilo-2);font-style:italic}
+@media print{
+  .obrazec,.gumbi-tisk,.ozadje-pokrajina{display:none!important}
+  body{background:#fff}
+  .porocilo-ovoj{padding:0}
+}
+</style>
+</head>
+<body data-stran="porocilo">
+<main class="porocilo-ovoj">
+  <h1>Poročilo o obiskih</h1>
+  <p class="pod">Spletna stran Mirana Kondriča · <span id="naslov-strani">miran-kodric.vercel.app</span></p>
+
+  <form class="obrazec" id="obrazec" autocomplete="off">
+    <div class="vrsta-polj">
+      <label for="od">Od<input type="date" id="od" required></label>
+      <label for="do">Do<input type="date" id="do" required></label>
+      <label for="geslo">Geslo za poročila<input type="password" id="geslo" required autocomplete="current-password"></label>
+    </div>
+    <div class="hitri" aria-label="Hitra izbira obdobja">
+      <button type="button" data-obdobje="mesec">Prejšnji mesec</button>
+      <button type="button" data-obdobje="30">Zadnjih 30 dni</button>
+      <button type="button" data-obdobje="6m">Zadnjih 6 mesecev</button>
+      <button type="button" data-obdobje="leto">Zadnje leto</button>
+      <button type="button" data-obdobje="letos">Letos</button>
+    </div>
+    <div><button class="gumb polno" type="submit">Pripravi poročilo</button></div>
+    <p id="sporocilo" role="status" aria-live="polite"></p>
+  </form>
+
+  <div id="porocilo" hidden></div>
+</main>
+<script src="js/porocilo.js"></script>
+</body>
+</html>

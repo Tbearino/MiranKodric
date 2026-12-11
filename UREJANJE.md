@@ -28,6 +28,11 @@
 ## Statistika obiskov
 
 Vercel → projekt → **Analytics**. Brez piškotkov, zato ni potrebna pasica za piškotke.
+Vercel (Hobby) hrani podatke le en mesec, zato jih `api/statistika.js` vsako noč shrani v arhiv (Redis).
+
+**Poročilo za poljubno obdobje:** `/porocilo.html` → geslo → obdobje → *Natisni ali shrani kot PDF*.
+
+Potrebne spremenljivke v Vercelu: `VERCEL_TOKEN`, `VERCEL_PROJECT_ID`, `VERCEL_TEAM_ID`, `CRON_SECRET`, `POROCILO_GESLO`.
 
 ## Strojno prevajanje
 
