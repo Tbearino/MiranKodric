@@ -17,16 +17,21 @@ module.exports = async (req, res) => {
     return (await r.json()).result;
   };
 
+  // vsaka knjiga ima svoj števec; knjiga o Janezu Nemcu obdrži starega
+  const k = String(req.query.k || 'janez-nemec');
+  if (!/^[a-z0-9-]{1,60}$/.test(k)) return res.status(400).json({ ogledi: null });
+  const stevec = k === 'janez-nemec' ? 'ogledi-knjiga' : `ogledi-knjiga:${k}`;
+
   try {
     if (req.query.stej === '1') {
       const ip = String(req.headers['x-real-ip'] || req.headers['x-forwarded-for'] || '').split(',')[0].trim();
       const dan = new Date().toISOString().slice(0, 10);
       const sol = process.env.OGLEDI_SOL || 'miran-kondric';
-      const kljuc = 'ogled:' + crypto.createHash('sha256').update(`${sol}|${dan}|${ip}`).digest('hex').slice(0, 32);
+      const kljuc = 'ogled:' + crypto.createHash('sha256').update(`${sol}|${dan}|${k}|${ip}`).digest('hex').slice(0, 32);
       const nov = await redis('set', kljuc, '1', 'NX', 'EX', '86400');
-      if (nov === 'OK') await redis('incr', 'ogledi-knjiga');
+      if (nov === 'OK') await redis('incr', stevec);
     }
-    const st = await redis('get', 'ogledi-knjiga');
+    const st = await redis('get', stevec);
     return res.status(200).json({ ogledi: Number(st) || 0 });
   } catch (e) {
     return res.status(500).json({ ogledi: null });
