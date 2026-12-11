@@ -1,4 +1,61 @@
 {
   "uvod": "Izbrane znanstvene objave s področja namiznega tenisa in športa. Iščete lahko po avtorju, naslovu, reviji ali ključnih besedah.",
-  "objave": []
+  "objave": [
+    {
+      "citat": "Munivrana, G., Furjan-Mandić, G., & Kondrič, M. (2015). Determining the structure and evaluating the role of technical-tactical elements in basic table tennis playing systems. *International Journal of Sports Science & Coaching*, 10(1), 111–132.",
+      "leto": "2015",
+      "povezava": "",
+      "avtorski": true,
+      "abstrakt": "",
+      "kljucne_besede": "namizni tenis, tehnika, taktika, analiza igre, sistemi igre"
+    },
+    {
+      "citat": "Kondrič, M., Zagatto, A. M., & Sekulić, D. (2013). The physiological demands of table tennis: A review. *Journal of Sports Science and Medicine*, 12(3), 362–370.",
+      "leto": "2013",
+      "povezava": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3772576/",
+      "avtorski": true,
+      "abstrakt": "Pregledni članek povzema raziskave o tem, kako telo deluje med treningom in tekmovanjem v namiznem tenisu. Med intenzivno igro prevladuje anaerobni alaktatni sistem, vzdržljivost pa igralcu pomaga, da si hitreje opomore med točkami, tekmami in tekmovalnimi dnevi.",
+      "kljucne_besede": "šport z loparji, fiziologija, obremenitve, merjenje"
+    },
+    {
+      "citat": "Kondrič, M., Matković, B. R., Furjan-Mandić, G., Hadžić, V., & Dervišević, E. (2011). Injuries in racket sports among Slovenian players. *Collegium Antropologicum*, 35(2), 413–417.",
+      "leto": "2011",
+      "povezava": "https://hrcak.srce.hr/68955",
+      "avtorski": true,
+      "abstrakt": "V okviru projekta Epidemiologija športnih poškodb v Sloveniji je bilo anketiranih 83 vrhunskih slovenskih igralcev športov z loparji. Poškodbe se večinoma nanašajo na mišično tkivo, sledijo poškodbe sklepov in kit. Igralci namiznega tenisa imajo manj poškodb kot igralci drugih športov z loparji.",
+      "kljucne_besede": "športi z loparji, poškodbe, tenis, badminton"
+    },
+    {
+      "citat": "Kondrič, M., Sekulić, D., & Furjan-Mandić, G. (2010). Substance use and misuse among Slovenian table tennis players. *Substance Use & Misuse*, 45(4), 543–553.",
+      "leto": "2010",
+      "povezava": "https://doi.org/10.3109/10826080903452553",
+      "avtorski": true,
+      "abstrakt": "",
+      "kljucne_besede": "namizni tenis, uživanje snovi, prehranska dopolnila, doping"
+    },
+    {
+      "citat": "Kondrič, M., Furjan-Mandić, G., Kondrič, L., & Gabaglio, A. (2010). Physiological demands and testing in table tennis. *International Journal of Table Tennis Sciences*, 6, 165–170.",
+      "leto": "2010",
+      "povezava": "",
+      "avtorski": true,
+      "abstrakt": "",
+      "kljucne_besede": "namizni tenis, testiranje, fiziologija"
+    },
+    {
+      "citat": "Kondrič, M., Furjan-Mandić, G., Hadžić, V., Dervišević, E., Matković, B., & Ochiana, N. (2008). Injuries in Slovenian table tennis players compared with injuries of some of the best Slovenian tennis players. *Gymnasium (Bacău)*, 8(13), 73–85.",
+      "leto": "2008",
+      "povezava": "",
+      "avtorski": true,
+      "abstrakt": "",
+      "kljucne_besede": "namizni tenis, tenis, poškodbe"
+    },
+    {
+      "citat": "Kondrič, M., Milić, R., & Furjan-Mandić, G. (2007). Physiological anaerobic characteristic of Slovenian elite table tennis players. *Acta Universitatis Palackianae Olomucensis. Gymnica*, 37(3), 68–78.",
+      "leto": "2007",
+      "povezava": "",
+      "avtorski": true,
+      "abstrakt": "",
+      "kljucne_besede": "namizni tenis, motorični testi, anaerobne sposobnosti, Wingate test"
+    }
+  ]
 }

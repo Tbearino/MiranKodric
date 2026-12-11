@@ -1,4 +1,29 @@
 {
   "uvod": "Novice o namiznem tenisu za ljudi z nevrodegenerativnimi boleznimi in o svetovnih prvenstvih igralcev s Parkinsonovo boleznijo.",
-  "novice": []
+  "novice": [
+    {
+      "naslov": "Projekt SWAN: namizni tenis za ljudi z nevrodegenerativnimi boleznimi",
+      "datum": "2024-12-01",
+      "opis": "Začel se je mednarodni projekt Spin for Well-being, ki raziskuje, kako lahko redna vadba namiznega tenisa pomaga ljudem s Parkinsonovo in drugimi nevrodegenerativnimi boleznimi.",
+      "povezava": "projekti.html",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jian_Nan_Yuan_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_06.jpg/960px-Jian_Nan_Yuan_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_06.jpg",
+      "objavljeno": true
+    },
+    {
+      "naslov": "Svetovno prvenstvo igralcev s Parkinsonovo boleznijo",
+      "datum": "2026-10-14",
+      "opis": "Vzorčna novica: igralci z vsega sveta so se pomerili v posamični in dvojični konkurenci. Med njimi je bila tudi slovenska ekipa, ki se je vrnila z dvema medaljama.",
+      "povezava": "",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Match_Yuan_x_Bello_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_05.jpg/960px-Match_Yuan_x_Bello_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_05.jpg",
+      "objavljeno": true
+    },
+    {
+      "naslov": "Vadba za boljše ravnotežje in koordinacijo",
+      "datum": "2026-06-02",
+      "opis": "Vzorčna novica: tedenski treningi v Ljubljani so odprti za vse, ki želijo z namiznim tenisom ohranjati gibljivost.",
+      "povezava": "",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Table_Tennis_racquet_and_ball_on_table_-_top_view.jpg/960px-Table_Tennis_racquet_and_ball_on_table_-_top_view.jpg",
+      "objavljeno": true
+    }
+  ]
 }
