@@ -518,3 +518,9 @@ a.izpostavljeno:hover h2{color:var(--vino)}
 .prva-stran .vodilni{grid-template-columns:minmax(0,3.5fr) minmax(0,6.5fr)}
 .avtor-skica{justify-self:center;max-width:250px}
 .avtor-risba{max-width:820px;margin-top:.5rem}
+/* skica igralca je v ozadju povezav, ne vzame prostora */
+.avtor-povezave{display:block;position:relative}
+.avtor-skica{position:absolute;right:0;top:2.6rem;bottom:0;width:min(330px,48%);max-width:none;margin:0;opacity:.32;z-index:0;pointer-events:none;display:flex;align-items:center}
+.avtor-skica img{width:100%;height:auto;max-height:100%;object-fit:contain;object-position:right center}
+.avtor-povezave .urednisko{position:relative;z-index:1}
+@media (max-width:760px){.avtor-skica{opacity:.2;width:60%;margin:0}}
