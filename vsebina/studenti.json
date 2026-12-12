@@ -1,4 +1,29 @@
 {
   "uvod": "Dosežki študentov Fakultete za šport v namiznem tenisu.",
-  "novice": []
+  "novice": [
+    {
+      "naslov": "Študentje Fakultete za šport prvaki univerzitetne lige",
+      "datum": "2026-11-20",
+      "opis": "Vzorčna novica: ekipa fakultete je po napetem finalu osvojila naslov univerzitetnih prvakov.",
+      "povezava": "",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/AG_23_Table_Tennis_29.jpg/960px-AG_23_Table_Tennis_29.jpg",
+      "objavljeno": true
+    },
+    {
+      "naslov": "Izbirni predmet Namizni tenis znova poln",
+      "datum": "2026-10-01",
+      "opis": "Vzorčna novica: za predmet se je prijavilo rekordno število študentov prvega letnika.",
+      "povezava": "",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nederlandse_Studentenkampioenschappen%2C_tafeltennissen%2C_Bestanddeelnr_919-0500.jpg/960px-Nederlandse_Studentenkampioenschappen%2C_tafeltennissen%2C_Bestanddeelnr_919-0500.jpg",
+      "objavljeno": true
+    },
+    {
+      "naslov": "Diplomsko delo o tehniki servisa nagrajeno",
+      "datum": "2026-06-18",
+      "opis": "Vzorčna novica: študentka je za analizo servisov vrhunskih igralcev prejela fakultetno nagrado.",
+      "povezava": "",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2022-08-19_European_Championships_2022_%E2%80%93_Table_Tennis_by_Sandro_Halank%E2%80%93007.jpg/960px-2022-08-19_European_Championships_2022_%E2%80%93_Table_Tennis_by_Sandro_Halank%E2%80%93007.jpg",
+      "objavljeno": true
+    }
+  ]
 }

@@ -1,4 +1,37 @@
 {
   "uvod": "Kaj se dogaja na področju namiznega tenisa.",
-  "projekti": []
+  "projekti": [
+    {
+      "naslov": "SWAN – Spin for Well-being",
+      "datum": "2024-12-01",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Matchs_de_32e_de_finale_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_01.jpg/960px-Matchs_de_32e_de_finale_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_01.jpg",
+      "opis": "Aktiven življenjski slog s terapevtskim namiznim tenisom za ljudi z nevrodegenerativnimi boleznimi. Mednarodni projekt, ki ga vodim na Fakulteti za šport (december 2024 – januar 2027).",
+      "povezava": "nt-ndd.html",
+      "objavljeno": true
+    },
+    {
+      "naslov": "Namizni tenis v šolah",
+      "datum": "2026-09-15",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/AG_23_Table_Tennis_22.jpg/960px-AG_23_Table_Tennis_22.jpg",
+      "opis": "Vzorčni projekt: delavnice za učitelje športa in šolska tekmovanja za začetnike.",
+      "povezava": "",
+      "objavljeno": true
+    },
+    {
+      "naslov": "Digitalni arhiv prekmurskega namiznega tenisa",
+      "datum": "2026-05-20",
+      "slika": "/slike/izrezek-2.png",
+      "opis": "Vzorčni projekt: zbiranje in digitalizacija fotografij, časopisnih izrezkov in zapisnikov klubov ob Muri.",
+      "povezava": "zgodovina.html",
+      "objavljeno": true
+    },
+    {
+      "naslov": "Testiranje mladih igralcev",
+      "datum": "2026-03-10",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/AG_23_Table_Tennis_36.jpg/960px-AG_23_Table_Tennis_36.jpg",
+      "opis": "Vzorčni projekt: merjenje motoričnih sposobnosti nadarjenih mladih igralcev in priporočila za trenerje.",
+      "povezava": "",
+      "objavljeno": true
+    }
+  ]
 }

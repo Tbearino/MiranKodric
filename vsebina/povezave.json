@@ -21,6 +21,27 @@
       "povezava": "https://www.fsp.uni-lj.si",
       "logo": "",
       "skupina": "Izobraževanje"
+    },
+    {
+      "ime": "Namiznoteniška zveza Slovenije",
+      "opis": "Domača tekmovanja, reprezentanca in klubi.",
+      "povezava": "https://ntzs.si",
+      "logo": "",
+      "skupina": "Zveze"
+    },
+    {
+      "ime": "Univerza v Ljubljani",
+      "opis": "",
+      "povezava": "https://www.uni-lj.si",
+      "logo": "",
+      "skupina": "Izobraževanje"
+    },
+    {
+      "ime": "Bibliografija v sistemu COBISS",
+      "opis": "Seznam objav prof. dr. Mirana Kondriča.",
+      "povezava": "https://cris.cobiss.net/ecris/si/en/researcher/8844",
+      "logo": "",
+      "skupina": "Raziskovanje"
     }
   ]
 }

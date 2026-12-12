@@ -2,6 +2,24 @@
   "uvod": "Pravila igre in uradni dokumenti.",
   "pravila": [
     {
+      "naslov": "Igra do 11 točk",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Match_Yuan_x_Bello_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_04.jpg/960px-Match_Yuan_x_Bello_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_04.jpg",
+      "opis": "Niz dobi igralec, ki prvi doseže 11 točk, razen pri izenačenju 10 : 10, ko je treba voditi za dve točki. Servis se zamenja vsaki dve točki.",
+      "povezava": "https://www.ittf.com/handbook/"
+    },
+    {
+      "naslov": "Servis",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jian_Nan_Yuan_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_06.jpg/960px-Jian_Nan_Yuan_-_Tennis_de_table_Jeux_Olympiques_2024_-_Paris_Arena_Sud_-_2024-07-29_-_06.jpg",
+      "opis": "Žogico je treba z odprte dlani vreči navpično vsaj 16 cm visoko in jo udariti, ko pada. Ves čas servisa mora biti vidna nasprotniku.",
+      "povezava": "https://www.ittf.com/handbook/"
+    },
+    {
+      "naslov": "Žogica in lopar",
+      "slika": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Table_Tennis_racquet_and_ball_on_table_-_top_view.jpg/960px-Table_Tennis_racquet_and_ball_on_table_-_top_view.jpg",
+      "opis": "Žogica ima premer 40 mm in tehta 2,7 g. Ena stran loparja je prevlečena s črno oblogo, druga pa z rdečo ali drugo dovoljeno svetlo barvo.",
+      "povezava": "https://www.ittf.com/handbook/"
+    },
+    {
       "naslov": "Majhne skrivnosti namiznot",
       "slika": "/slike/vsebina/pasted-image-1796927636877.webp",
       "opis": "What is Lorem Ipsum?\nLorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",

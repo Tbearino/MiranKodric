@@ -1,4 +1,37 @@
 {
   "uvod": "Para namizni tenis v časopisih in na spletu.",
-  "clanki": []
+  "clanki": [
+    {
+      "naslov": "Paralimpijski turnir: igra brez meja",
+      "vir": "Vzorčni vir",
+      "datum": "2026-09-05",
+      "izrezek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/300812_-_Melissa_Tapper_-_3b_-_2012_Summer_Paralympics_%2801%29.jpg/960px-300812_-_Melissa_Tapper_-_3b_-_2012_Summer_Paralympics_%2801%29.jpg",
+      "opis": "Vzorčni članek: pregled paralimpijskega turnirja in nastopov igralcev v vozičkih in stoje.",
+      "povezava": ""
+    },
+    {
+      "naslov": "Seul 1988: ko je namizni tenis osvojil paralimpijske igre",
+      "vir": "Vzorčni vir",
+      "datum": "2026-07-12",
+      "izrezek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/XX1088_-_Seoul_Paralympic_Games_Womens_Table_Tennis_Athlete_Shots_-_3_of_3_-_Scan.jpg/960px-XX1088_-_Seoul_Paralympic_Games_Womens_Table_Tennis_Athlete_Shots_-_3_of_3_-_Scan.jpg",
+      "opis": "Vzorčni članek: spomini na paralimpijske igre v Seulu in razvoj para namiznega tenisa.",
+      "povezava": ""
+    },
+    {
+      "naslov": "Trening na vozičku: kaj je drugače?",
+      "vir": "Vzorčni vir",
+      "datum": "2026-04-22",
+      "izrezek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Csaba_Bobary_playing_table_tennis_at_1992_Paralympics.jpg/960px-Csaba_Bobary_playing_table_tennis_at_1992_Paralympics.jpg",
+      "opis": "Vzorčni članek: trenerji razložijo posebnosti tehnike in gibanja ob mizi.",
+      "povezava": ""
+    },
+    {
+      "naslov": "Sydney 2000: zgodbe s paralimpijskih iger",
+      "vir": "Vzorčni vir",
+      "datum": "2026-02-03",
+      "izrezek": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/251000_-_Table_Tennis_Ross_Schurgott_action_-_3b_-_Sydney_2000_match_photo.jpg/960px-251000_-_Table_Tennis_Ross_Schurgott_action_-_3b_-_Sydney_2000_match_photo.jpg",
+      "opis": "Vzorčni članek: utrinki z iger v Sydneyju.",
+      "povezava": ""
+    }
+  ]
 }
