@@ -3,24 +3,31 @@
   "povezave": [
     {
       "ime": "Mednarodna namiznoteniška zveza (ITTF)",
-      "opis": "Svetovna zveza, pravila, lestvice in tekmovanja.",
       "povezava": "https://www.ittf.com",
-      "logo": "",
+      "opis": "Svetovna zveza, pravila, lestvice in tekmovanja.",
+      "logo": "/slike/vsebina/3d-green-round.webp",
       "skupina": "Zveze"
     },
     {
       "ime": "Evropska namiznoteniška zveza (ETTU)",
-      "opis": "Evropska prvenstva in tekmovanja.",
       "povezava": "https://www.ettu.org",
-      "logo": "",
+      "opis": "Evropska prvenstva in tekmovanja.",
+      "logo": "/slike/vsebina/ettu_logo_stream.webp",
       "skupina": "Zveze"
     },
     {
       "ime": "Fakulteta za šport, Univerza v Ljubljani",
-      "opis": "",
       "povezava": "https://www.fsp.uni-lj.si",
-      "logo": "",
+      "opis": "",
+      "logo": "/slike/vsebina/ul_fs-i-logoeng-ver-cmyk_color.webp",
       "skupina": "Izobraževanje"
+    },
+    {
+      "ime": "World Table Tennis",
+      "povezava": "https://www.worldtabletennis.com/home",
+      "opis": "Stran Mednarodne namiznoteniške zveze - WTT",
+      "logo": "/slike/vsebina/wtt-logo.webp",
+      "skupina": ""
     }
   ]
 }
