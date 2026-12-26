@@ -1,4 +1,13 @@
 {
   "uvod": "Novice o namiznem tenisu za ljudi z nevrodegenerativnimi boleznimi in o svetovnih prvenstvih igralcev s Parkinsonovo boleznijo.",
-  "novice": []
+  "novice": [
+    {
+      "naslov": "Projekt SWAN - skrb za programe bolnikov z nevrodegenerativnimi boleznimi",
+      "datum": "2026-12-25",
+      "opis": "Za nevrodegenerativne bolezni (NDB) je značilno postopno propadanje zgradbe in delovanja živčnega sistema.\nMed najpogostejšimi sta Alzheimerjeva in Parkinsonova bolezen, ki prizadeneta 10,5 oziroma 1,5 milijona Evropejcev.\nRaziskave kažejo, da lahko telesna vadba ne le zmanjša tveganje za nastanek NDB, temveč tudi upočasni njihovo napredovanje po postavitvi diagnoze. V zadnjih letih se namizni tenis uveljavlja kot potencialna terapevtska oziroma nefarmakološka oblika vadbe pri NDB. Zaradi svoje dinamične narave, spodbujanja kognitivnih in motoričnih sposobnosti ter elementov interaktivnosti in socializacije je namizni tenis cenovno ugoden, zabaven in dostopen šport. Cilj tega projekta je zasnovati, izvesti in ovrednotiti strukturiran program vadbe namiznega tenisa za osebe z NDB, s čimer se spodbuja socialna vključenost, enake športne možnosti ter telesna dejavnost, ki krepi zdravje. Poleg tega projekt vključuje ozaveščanje različnih deležnikov o prednostih namiznega tenisa pri obvladovanju NDB. Končni cilj je priprava smernic za vadbo, ki bodo omogočile učinkovito vključevanje programov namiznega tenisa v različna okolja – od športnih klubov do domov za starejše – na lokalni, nacionalni, regionalni in mednarodni ravni. Pri tej pobudi sodeluje raznolik konzorcij, ki vključuje namiznoteniške klube, zveze, univerze, nevladne organizacije, domove za starejše in ponudnike tehnoloških rešitev. Skupaj si prizadevajo izboljšati dobro počutje ljudi z NDB v Evropi s pomočjo namiznega tenisa.",
+      "povezava": "https://www.swan-erasmus.eu",
+      "slika": "/slike/vsebina/swan-flag.webp",
+      "objavljeno": true
+    }
+  ]
 }
