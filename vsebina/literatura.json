@@ -5,13 +5,12 @@
       "naslov": "Janez Nemec, prvi državni prvak v namiznem tenisu",
       "avtorji": "Miran Kondrič in Jože Nemec",
       "leto": "2025",
+      "kraj": "Radenci",
       "vrsta": "Monografija",
       "opis": "Življenje prvega državnega prvaka in razvoj namiznega tenisa v Prekmurju, z izvirnimi fotografijami in časopisnimi viri.",
-      "naslovnica": "slike/naslovna.jpg",
-      "povezava": "knjiga.html",
-      "bralnik": true,
-      "kraj": "Radenci",
       "opis_dolg": "Maja 1930 je v Murski Soboti potekalo prvo državno prvenstvo v namiznem tenisu. Posamično ga je dobil Janez Nemec (1912–2001), igralec domačega Športnega kluba Mura.\n\nKnjiga je prvo delo, ki v celoti predstavi njegovo življenje in z njim razvoj namiznega tenisa v Prekmurju, sto let po prvi omembi te igre ob Muri. Časopisni zapisi so namenoma ohranjeni v izvirnem jeziku in pravopisu.",
+      "naslovnica": "slike/naslovna.jpg",
+      "datoteka": "",
       "kazalo": [
         {
           "naslov": "Predgovor",
@@ -130,29 +129,36 @@
           "stran": 304
         }
       ],
-      "datoteka": ""
+      "povezava": "knjiga.html",
+      "bralnik": true
     },
     {
-      "naslov": "Namizni tenis: vadba z več žogicami",
-      "avtorji": "Miran Kondrič, Radivoj Hudetz in Neven Karković",
-      "leto": "2005",
-      "vrsta": "DVD",
-      "opis": "",
-      "naslovnica": "",
+      "naslov": "Namizni tenis v šoli",
+      "avtorji": "Miran Kondrič, Marjan Horvat",
+      "leto": "2008",
+      "kraj": "Ljubljana",
+      "vrsta": "Učbenik",
+      "opis": "Učbenik - Namizni tenis v šoli: vadba in igralne oblike namiznega tenisa",
+      "opis_dolg": "Namizni tenis je mogoče igrati tako na zunanjih kot na notranjih površinah. Za postavitev mize ne potrebujemo veliko prostora. Na zunanjih površinah vplivajo na igro vremenski pogoji (brezvetrje), medtem ko lahko na notranjih površinah igramo, kjerkoli je le možno postaviti mizo. Zaradi svoje prostorske nezahtevnosti je namizni tenis idealen šport za najrazličnejše prostore. Nizki stroški rekvizitov in relativno dolga doba trajanja (oblog) pa uvrščajo namizni tenis v rang cenejših športnih panog.\n\n V šoli ima ponavadi športni pedagog na žalost na razpolago malo miz; skupine so velike in tudi vsak učenec nima na razpolago loparja, ki bi mu omogočal udarce z rotacijo. Tako je športni pedagog prisiljen spremeniti pravila igranja, ki pa mu na drugi strani odpirajo pedagoške možnosti učenja namiznega tenisa.\n\n S pričujočo knjigo želiva vsem zainteresiranim približati namizni tenis kot zdravju prijazno športno panogo, ki je namenjena vsakomur, ne glede na njegove sposobnosti. Priročnik je namenjen predvsem športnim pedagogom v osnovnih in srednjih šolah, zagotovo pa bodo koristne informacije našli tudi vaditelji in trenerji namiznega tenisa, ki delajo z začetniki in rekreativnimi igralci.\n\n Na ta način je zapolnjena vrzel, ki je že dolgo prisotna v slovenskem namiznoteniškem prostoru. Tako je končno dostopna literatura tudi tistim, ki želijo igrati namizni tenis nekoliko „drugače“ ali pa za igranje nimajo na razpolago dovolj rekvizitov.",
+      "naslovnica": "/slike/vsebina/bojan-232.webp",
+      "datoteka": "/knjige/izvirniki/knjiga_postavitev_3_kondric_final.pdf",
+      "kazalo": [],
       "povezava": "",
-      "bralnik": false,
-      "datoteka": ""
+      "bralnik": false
     },
     {
       "naslov": "Telesna priprava namiznoteniškega igralca",
       "avtorji": "Miran Kondrič in Gordana Furjan-Mandić",
       "leto": "2002",
+      "kraj": "",
       "vrsta": "Priročnik",
       "opis": "Fakulteta za šport, 118 strani.",
+      "opis_dolg": "",
       "naslovnica": "",
+      "datoteka": "",
+      "kazalo": [],
       "povezava": "",
-      "bralnik": false,
-      "datoteka": ""
+      "bralnik": false
     }
   ]
 }
